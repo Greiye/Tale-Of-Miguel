@@ -15,7 +15,8 @@ func _ready() -> void:
 		stage.camera.make_current()
 		box.labels.camera = stage.camera
 		stage.speaks(each[1])
-		box.say(each[1], each[2], each[3])
+		var said := func(text): return TranslationServer.translate(text, "dialogue")
+		box.say(each[1], said.call(each[2]), each[3].map(said))
 		box.finish_typing()
 		box.labels.marks = stage.marks()
 		for i in 5:

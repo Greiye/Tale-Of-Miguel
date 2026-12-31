@@ -1,7 +1,7 @@
 class_name AtmosAnswer
 ## Reads a number the player wrote: "2.9", "2,9 ms" or "140 samples". What can't be read costs nothing.
 
-const UNITS := ["milliseconds", "millisecond", "ms", "samples", "sample", "decibels", "decibel", "db"]
+const UNITS := ["milisegundos", "milisegundo", "muestras", "muestra", "decibelios", "decibelio", "decibeles", "decibel", "milliseconds", "millisecond", "ms", "samples", "sample", "decibels", "db"]
 
 
 ## { value, problem }. "problem" is empty when it could be read.

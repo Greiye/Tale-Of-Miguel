@@ -52,7 +52,7 @@ func _draw_front() -> void:
 	for i in 2:
 		var tip := corner + Vector2(26 + i * 34 - 4.0 * sin(Time.get_ticks_msec() * 0.012), 42)
 		_front.draw_colored_polygon(PackedVector2Array([tip, tip + Vector2(32, -22), tip + Vector2(32, 22)]), dark)
-	_front.draw_string(Paper.BOLD, corner + Vector2(118, 56), "REWIND", HORIZONTAL_ALIGNMENT_LEFT, -1, 40, dark)
+	_front.draw_string(Paper.BOLD, corner + Vector2(118, 56), tr("REWIND"), HORIZONTAL_ALIGNMENT_LEFT, -1, 40, dark)
 
 
 func _draw_gothic_sign(corner: Vector2) -> void:
@@ -60,7 +60,7 @@ func _draw_gothic_sign(corner: Vector2) -> void:
 	for i in 2:
 		var tip := corner + Vector2(64 + i * 30 - 4.0 * sin(Time.get_ticks_msec() * 0.012), 44)
 		_front.draw_colored_polygon(PackedVector2Array([tip, tip + Vector2(26, -18), tip + Vector2(26, 18)]), Gothic.BRIGHT)
-	_front.draw_string(Gothic.heading_font(), corner + Vector2(142, 57), "Rewind", HORIZONTAL_ALIGNMENT_LEFT, -1, 38, Gothic.BRIGHT)
+	_front.draw_string(Gothic.heading_font(), corner + Vector2(142, 57), tr("Rewind"), HORIZONTAL_ALIGNMENT_LEFT, -1, 38, Gothic.BRIGHT)
 
 
 func stop() -> void:

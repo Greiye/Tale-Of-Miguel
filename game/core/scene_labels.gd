@@ -76,7 +76,7 @@ func _seen_part(a: Vector2, b: Vector2) -> Vector2:
 func _draw_text(at: Vector2, shift: Vector2, text: String) -> void:
 	if at == Vector2.INF:
 		return
-	text = CourseWords.say(text)
+	text = tr(CourseWords.say(text))
 	var font := tag_font
 	var extent := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, tag_size)
 	# Beside the answer panel, under the health bars and inside the window.

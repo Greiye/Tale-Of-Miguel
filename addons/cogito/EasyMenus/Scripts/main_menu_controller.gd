@@ -101,6 +101,7 @@ func _put_on_gothic() -> void:
 	_first_title = _title.text
 	_first_under = under.text
 	_add_courses(list)
+	_add_language(list)
 	for button : Button in $ContentMain/GameMenu.find_children("*", "Button", true, false):
 		button.text = button.text.strip_edges()
 		var on_page : bool = course_pages.values().any(func(page): return page.is_ancestor_of(button)) and button.name != "Back"
@@ -109,6 +110,31 @@ func _put_on_gothic() -> void:
 		Gothic.dress(button, button.get_meta("role", Gothic.LEAVE if button.name == "QuitButton" else Gothic.ORDINARY))
 	for button : Button in find_children("ApplyChanges", "Button", true, false):
 		Gothic.dress(button, Gothic.GO)
+
+
+## One press to the other language, named in that language. The options have the same choice.
+func _add_language(list: VBoxContainer) -> void:
+	var choice : OptionButton = find_child("LanguageOptionButton")
+	var button := _menu_button("LanguageButton", "", Gothic.ORDINARY, func():
+		choice.set_language_by_code("en" if TranslationServer.get_locale().begins_with("es") else "es"))
+	button.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+	list.add_child(button)
+	for row in list.get_children(): # above the options
+		if row.name == "OptionsButton" or row.find_child("OptionsButton"):
+			list.move_child(button, row.get_index())
+			break
+	_name_language()
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_name_language()
+
+
+func _name_language() -> void:
+	var button : Button = find_child("LanguageButton", true, false)
+	if button:
+		button.text = "English" if TranslationServer.get_locale().begins_with("es") else "Español"
 
 
 #region Courses

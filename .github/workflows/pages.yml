@@ -1,5 +1,5 @@
 # Builds the browser version without a window and publishes it on GitHub Pages, after every push to main.
-# Needs Settings > Pages > Source: GitHub Actions, once.
+# Needs Settings > Pages > Source: GitHub Actions, once. Until then the job is skipped.
 name: Publish the game
 
 on:
@@ -22,6 +22,7 @@ env:
 
 jobs:
   publish:
+    if: github.event.repository.has_pages
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment:

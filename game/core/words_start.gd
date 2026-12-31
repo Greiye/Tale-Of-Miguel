@@ -4,6 +4,7 @@ extends Node
 
 func _enter_tree() -> void:
 	CourseWords.start()
+	BlankWords.start()
 
 
 func _notification(what: int) -> void:

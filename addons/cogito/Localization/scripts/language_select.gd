@@ -3,6 +3,7 @@ extends OptionButton
 # Define available languages and their properties
 var languages: Array[Dictionary] = [
 	{"code": "en", "icon": preload("res://addons/cogito/Assets/Graphics/Flags/flag_us.png"), "text": "  English"},
+	{"code": "es", "text": "  Español"},
 	{"code": "de", "icon": preload("res://addons/cogito/Assets/Graphics/Flags/flag_de.png"), "text": "  Deutsch"},
 ]
  

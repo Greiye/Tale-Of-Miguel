@@ -1,0 +1,725 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "dialogue"
+msgid "The front door sticks. Miguel puts his shoulder to it, the way everyone here does."
+msgstr "La puerta de entrada se atora. Miguel la empuja con el hombro, como todos los que viven aquí."
+
+msgctxt "dialogue"
+msgid "Shoes. Your father's asleep."
+msgstr "Los zapatos. Tu papá está dormido."
+
+msgctxt "dialogue"
+msgid "On the chair again?"
+msgstr "¿Otra vez en la silla?"
+
+msgctxt "dialogue"
+msgid "He sat down to take his boots off. That's as far as he got."
+msgstr "Se sentó a quitarse las botas. Hasta ahí llegó."
+
+msgctxt "dialogue"
+msgid "Rubén has one boot on. His second shift starts in three hours."
+msgstr "Rubén tiene una bota puesta. Su segundo turno empieza en tres horas."
+
+msgctxt "dialogue"
+msgid "You smell like cardboard."
+msgstr "Hueles a cartón."
+
+msgctxt "dialogue"
+msgid "Eleven hours of it. Why are you up?"
+msgstr "Once horas de cartón. ¿Qué haces despierta?"
+
+msgctxt "dialogue"
+msgid "Homework. It's quiet now."
+msgstr "Tarea. Ahorita hay silencio."
+
+msgctxt "dialogue"
+msgid "There's rice. Don't finish it, your father hasn't eaten."
+msgstr "Hay arroz. No te lo acabes, tu papá no ha comido."
+
+msgctxt "dialogue"
+msgid "There is a letter under the salt. It has been opened, folded, and opened again."
+msgstr "Hay una carta debajo del salero. La abrieron, la doblaron y la volvieron a abrir."
+
+msgctxt "dialogue"
+msgid "Read the letter."
+msgstr "Leer la carta."
+
+msgctxt "dialogue"
+msgid "The rent goes up by two hundred a month. The first of the month is in nineteen days."
+msgstr "La renta sube doscientos al mes. Faltan diecinueve días para el primero."
+
+msgctxt "dialogue"
+msgid "When were you going to tell me?"
+msgstr "¿Cuándo me lo ibas a decir?"
+
+msgctxt "dialogue"
+msgid "When you'd slept."
+msgstr "Cuando hubieras dormido."
+
+msgctxt "dialogue"
+msgid "Leave it where it is."
+msgstr "Dejarla donde está."
+
+msgctxt "dialogue"
+msgid "Elena sees him see it. Neither of them says anything."
+msgstr "Elena ve que Miguel la vio. Ninguno de los dos dice nada."
+
+msgctxt "dialogue"
+msgid "I have the offices until two, then Mrs. Hale's mother until nine. Lucía, the bus."
+msgstr "Tengo las oficinas hasta las dos, y luego a la mamá de la señora Hale hasta las nueve. Lucía, el camión."
+
+msgctxt "dialogue"
+msgid "Mamá, sit down for five minutes."
+msgstr "Mamá, siéntate cinco minutos."
+
+msgctxt "dialogue"
+msgid "If I sit down I'm your father."
+msgstr "Si me siento, me quedo como tu papá."
+
+msgctxt "dialogue"
+msgid "The door sticks. She puts her shoulder to it."
+msgstr "La puerta se atora. Ella la empuja con el hombro."
+
+msgctxt "dialogue"
+msgid "Nobody did anything wrong, right? We're not in trouble?"
+msgstr "Nadie hizo nada malo, ¿verdad? ¿No estamos en problemas?"
+
+msgctxt "dialogue"
+msgid "\"No. Nobody did anything wrong.\""
+msgstr "“No. Nadie hizo nada malo.”"
+
+msgctxt "dialogue"
+msgid "Then why is it like this?"
+msgstr "¿Entonces por qué es así?"
+
+msgctxt "dialogue"
+msgid "\"Go catch your bus.\""
+msgstr "“Vete, que se te va el camión.”"
+
+msgctxt "dialogue"
+msgid "That's what Mamá says too."
+msgstr "Eso dice Mamá también."
+
+msgctxt "dialogue"
+msgid "Miguel eats half the rice. On his phone is a message he has read nine times. A studio across the river needs somebody who can learn Atmos, fast. Trial basis. No pay until the work passes."
+msgstr "Miguel se come la mitad del arroz. En el teléfono tiene un mensaje que ya leyó nueve veces. Un estudio del otro lado del río busca a alguien que aprenda Atmos, y rápido. A prueba. Sin sueldo hasta que el trabajo pase."
+
+msgctxt "dialogue"
+msgid "Look at you. The dead walk."
+msgstr "Mírate nomás. Los muertos caminan."
+
+msgctxt "dialogue"
+msgid "I'm off. I was off. They called me for tonight again."
+msgstr "Hoy descanso. Descansaba. Ya me llamaron para la noche."
+
+msgctxt "dialogue"
+msgid "So say no."
+msgstr "Pues di que no."
+
+msgctxt "dialogue"
+msgid "Who says no?"
+msgstr "¿Quién dice que no?"
+
+msgctxt "dialogue"
+msgid "Me. All the time. They wanted me for crew lead, did I tell you? More money, more phone calls. I said no thank you, I'll carry the boards."
+msgstr "Yo. Siempre. Me querían de jefe de cuadrilla, ¿te conté? Más dinero, más llamadas. Les dije que no, gracias, yo cargo las tablas."
+
+msgctxt "dialogue"
+msgid "He laughs, and the laugh turns into coughing. It goes on for longer than a cough should."
+msgstr "Se ríe, y la risa se le vuelve tos. Dura más de lo que debería durar una tos."
+
+msgctxt "dialogue"
+msgid "How long have you had that?"
+msgstr "¿Desde cuándo tienes eso?"
+
+msgctxt "dialogue"
+msgid "It's dust. It's a building site, primo, it's made of dust."
+msgstr "Es polvo. Es una obra, primo, está hecha de polvo."
+
+msgctxt "dialogue"
+msgid "He opens and closes his left hand, as if it belonged to someone else."
+msgstr "Abre y cierra la mano izquierda, como si fuera de otra persona."
+
+msgctxt "dialogue"
+msgid "\"What did the doctor say?\""
+msgstr "“¿Qué dijo el doctor?”"
+
+msgctxt "dialogue"
+msgid "To take it easy. So I'm taking it easy. See? I'm sitting."
+msgstr "Que me lo tome con calma. Y con calma me lo tomo. ¿Ves? Estoy sentado."
+
+msgctxt "dialogue"
+msgid "\"You could do more than carry boards.\""
+msgstr "“Podrías hacer más que cargar tablas.”"
+
+msgctxt "dialogue"
+msgid "Sure. And then what? I'd be a tired man with a clipboard."
+msgstr "Claro. ¿Y luego qué? Sería un hombre cansado con una carpeta."
+
+msgctxt "dialogue"
+msgid "Come work here. I'll talk to the foreman. Same pay every Friday, home by five."
+msgstr "Vente a trabajar aquí. Yo hablo con el capataz. La misma paga cada viernes, y a las cinco en tu casa."
+
+msgctxt "dialogue"
+msgid "There's this studio thing."
+msgstr "Tengo lo del estudio."
+
+msgctxt "dialogue"
+msgid "Does it pay?"
+msgstr "¿Pagan?"
+
+msgctxt "dialogue"
+msgid "Not yet."
+msgstr "Todavía no."
+
+msgctxt "dialogue"
+msgid "Mine pays Friday."
+msgstr "Aquí pagan el viernes."
+
+msgctxt "dialogue"
+msgid "He holds out his hand for the headphones. Miguel gives them to him and plays one of the practice sounds."
+msgstr "Extiende la mano para que le pase los audífonos. Miguel se los da y le pone uno de los sonidos de práctica."
+
+msgctxt "dialogue"
+msgid "Behind me."
+msgstr "Atrás de mí."
+
+msgctxt "dialogue"
+msgid "That took me a week."
+msgstr "A mí me tomó una semana."
+
+msgctxt "dialogue"
+msgid "Things come from behind you here. You learn or you don't. Is that the whole job? Knowing where it is?"
+msgstr "Aquí las cosas te llegan por atrás. Aprendes o no aprendes. ¿Ese es todo el trabajo? ¿Saber dónde está?"
+
+msgctxt "dialogue"
+msgid "It's the first part."
+msgstr "Es la primera parte."
+
+msgctxt "dialogue"
+msgid "Beto gives the headphones back. He doesn't ask about the second part."
+msgstr "Beto le devuelve los audífonos. No pregunta por la segunda parte."
+
+msgctxt "dialogue"
+msgid "You're the warehouse."
+msgstr "Tú eres el del almacén."
+
+msgctxt "dialogue"
+msgid "Miguel."
+msgstr "Miguel."
+
+msgctxt "dialogue"
+msgid "I've had four people on trial this year. Two were better than you'll be for a long time. They stopped coming."
+msgstr "Este año he tenido a cuatro a prueba. Dos eran mejores de lo que tú vas a ser en mucho tiempo. Dejaron de venir."
+
+msgctxt "dialogue"
+msgid "The room is free from two to five in the morning, because nobody wants it from two to five in the morning. You can have that."
+msgstr "La sala está libre de dos a cinco de la mañana, porque nadie la quiere de dos a cinco de la mañana. Esa te la puedo dar."
+
+msgctxt "dialogue"
+msgid "I get off at one."
+msgstr "Salgo a la una."
+
+msgctxt "dialogue"
+msgid "Then you'll be early."
+msgstr "Entonces vas a llegar temprano."
+
+msgctxt "dialogue"
+msgid "\"What happens if I'm not good enough?\""
+msgstr "“¿Y si no soy lo bastante bueno?”"
+
+msgctxt "dialogue"
+msgid "Then I'll tell you, and you'll have lost some sleep."
+msgstr "Entonces te lo digo, y habrás perdido unas horas de sueño."
+
+msgctxt "dialogue"
+msgid "\"Will it lead to anything?\""
+msgstr "“¿Esto lleva a algún lado?”"
+
+msgctxt "dialogue"
+msgid "I don't know. Anyone who says they do is selling a course."
+msgstr "No sé. El que te diga que sí te está vendiendo un curso."
+
+msgctxt "dialogue"
+msgid "Headphones on. Something is going to come at you, and you won't see it. Tell me where it is."
+msgstr "Ponte los audífonos. Algo va a venir hacia ti, y no lo vas a ver. Dime dónde está."
+
+msgctxt "dialogue"
+msgid "He is so tired that the walls seem to move. When the sound comes, it isn't a sound. It's something in the dark, and it knows where he is."
+msgstr "Está tan cansado que parece que las paredes se mueven. Cuando llega el sonido, no es un sonido. Es algo en la oscuridad, y sabe dónde está él."
+
+msgctxt "dialogue"
+msgid "Good. Once is luck. Do it when you've been up for twenty hours."
+msgstr "Bien. Una vez es suerte. Hazlo cuando lleves veinte horas despierto."
+
+msgctxt "dialogue"
+msgid "I have been up for twenty hours."
+msgstr "Llevo veinte horas despierto."
+
+msgctxt "dialogue"
+msgid "Then do it tomorrow."
+msgstr "Entonces hazlo mañana."
+
+msgctxt "dialogue"
+msgid "You got there on the second try. A client hears the first one."
+msgstr "Le atinaste a la segunda. El cliente oye la primera."
+
+msgctxt "dialogue"
+msgid "Right side, wrong place. Front and back sit equally far from both ears. Only the tone gives them away."
+msgstr "El lado correcto, el lugar equivocado. Adelante y atrás quedan igual de lejos de los dos oídos. Solo el timbre los delata."
+
+msgctxt "dialogue"
+msgid "I thought I had it."
+msgstr "Creí que ya lo tenía."
+
+msgctxt "dialogue"
+msgid "Everyone thinks they have it. That's why we check."
+msgstr "Todos creen que ya lo tienen. Por eso se revisa."
+
+msgctxt "dialogue"
+msgid "No."
+msgstr "No."
+
+msgctxt "dialogue"
+msgid "She lets the word stand there. It's four in the morning, and there is nothing to put next to it."
+msgstr "Deja la palabra ahí. Son las cuatro de la mañana, y no hay nada que ponerle al lado."
+
+msgctxt "dialogue"
+msgid "Again tomorrow, if there's a tomorrow. That's up to you."
+msgstr "Otra vez mañana, si hay mañana. Eso depende de ti."
+
+msgctxt "dialogue"
+msgid "His phone lights up on the desk. The warehouse. They're short for the six o'clock."
+msgstr "El teléfono se enciende en el escritorio. El almacén. Les falta gente para el turno de las seis."
+
+msgctxt "dialogue"
+msgid "Answer it."
+msgstr "Contestar."
+
+msgctxt "dialogue"
+msgid "Yeah. Yeah, I can be there."
+msgstr "Sí. Sí, ahí estoy."
+
+msgctxt "dialogue"
+msgid "Okafor doesn't look up. She has seen this part before."
+msgstr "Okafor no levanta la vista. Esta parte ya la ha visto."
+
+msgctxt "dialogue"
+msgid "Turn it face down."
+msgstr "Voltearlo boca abajo."
+
+msgctxt "dialogue"
+msgid "It lights up twice more. Each time is about ninety dollars."
+msgstr "Se enciende dos veces más. Cada vez son unos noventa dólares."
+
+msgctxt "dialogue"
+msgid "One more before you go. This time it's over your head."
+msgstr "Una más antes de que te vayas. Esta viene por arriba."
+
+msgctxt "dialogue"
+msgid "Tía Carmen's house has two bedrooms and nine people in it. The beds are never cold. Somebody is always getting up when somebody is lying down."
+msgstr "La casa de la tía Carmen tiene dos cuartos y nueve personas. Las camas nunca se enfrían. Siempre hay alguien levantándose cuando otro se acuesta."
+
+msgctxt "dialogue"
+msgid "Miguel! Eat. Stand there, there's room there. Move the boots."
+msgstr "¡Miguel! Come. Párate ahí, ahí hay lugar. Quita las botas."
+
+msgctxt "dialogue"
+msgid "Happy birthday, Tía."
+msgstr "Feliz cumpleaños, tía."
+
+msgctxt "dialogue"
+msgid "Is it? I have to be at the hospital laundry at ten. Sing fast."
+msgstr "¿Es hoy? A las diez tengo que estar en la lavandería del hospital. Canten rápido."
+
+msgctxt "dialogue"
+msgid "He was right about the sound overhead. He'd like to tell somebody. The television is on, a baby is crying, and two people are asking who has the car."
+msgstr "Acertó con el sonido de arriba. Le gustaría contárselo a alguien. La tele está prendida, un bebé llora y dos personas preguntan quién tiene el carro."
+
+msgctxt "dialogue"
+msgid "He was wrong about the sound overhead. He can still hear it. Upstairs somebody is walking around, getting ready for work."
+msgstr "Falló con el sonido de arriba. Todavía lo oye. En el piso de arriba alguien camina, alistándose para el trabajo."
+
+msgctxt "dialogue"
+msgid "Beto has the good chair. Nobody seems to mind."
+msgstr "Beto tiene la silla buena. A nadie parece molestarle."
+
+msgctxt "dialogue"
+msgid "Smell that. Pork, onions, everybody's shoes. What else do you want?"
+msgstr "Huele eso. Puerco, cebolla, los zapatos de todos. ¿Qué más quieres?"
+
+msgctxt "dialogue"
+msgid "On the shelf behind him is a pill bottle and a kitchen knife. The pills have been cut in half."
+msgstr "En la repisa, detrás de él, hay un frasco de pastillas y un cuchillo de cocina. Las pastillas están partidas a la mitad."
+
+msgctxt "dialogue"
+msgid "You're halving them."
+msgstr "Las estás partiendo."
+
+msgctxt "dialogue"
+msgid "They last twice as long. That's math. You like math."
+msgstr "Así duran el doble. Son matemáticas. A ti te gustan las matemáticas."
+
+msgctxt "dialogue"
+msgid "Your mother is sixty-one, and she's leaving for her second job in an hour."
+msgstr "Tu mamá tiene sesenta y un años, y en una hora se va a su segundo trabajo."
+
+msgctxt "dialogue"
+msgid "And tomorrow she'll come home, and I'll have made the eggs. I'm here, primo. When was the last time you saw your sister awake?"
+msgstr "Y mañana va a llegar, y yo ya habré hecho los huevos. Yo estoy aquí, primo. ¿Cuándo fue la última vez que viste despierta a tu hermana?"
+
+msgctxt "dialogue"
+msgid "\"I'm doing this for her.\""
+msgstr "“Esto lo hago por ella.”"
+
+msgctxt "dialogue"
+msgid "Does she know that?"
+msgstr "¿Y ella lo sabe?"
+
+msgctxt "dialogue"
+msgid "\"Don't you want out of here?\""
+msgstr "“¿No quieres salir de aquí?”"
+
+msgctxt "dialogue"
+msgid "Out to where?"
+msgstr "¿Salir a dónde?"
+
+msgctxt "dialogue"
+msgid "He really is asking. He waits for an answer."
+msgstr "Lo pregunta de verdad. Espera la respuesta."
+
+msgctxt "dialogue"
+msgid "Say nothing."
+msgstr "No decir nada."
+
+msgctxt "dialogue"
+msgid "Yeah."
+msgstr "Pues sí."
+
+msgctxt "dialogue"
+msgid "No fighting on my birthday. Beto, your medicine."
+msgstr "No se peleen en mi cumpleaños. Beto, tu medicina."
+
+msgctxt "dialogue"
+msgid "I took it."
+msgstr "Ya me la tomé."
+
+msgctxt "dialogue"
+msgid "He took it."
+msgstr "Ya se la tomó."
+
+msgctxt "dialogue"
+msgid "She says it to Miguel, not to Beto. Then she looks for her other shoe."
+msgstr "Se lo dice a Miguel, no a Beto. Luego busca el otro zapato."
+
+msgctxt "dialogue"
+msgid "How can you be fine with this?"
+msgstr "¿Cómo puedes estar bien con esto?"
+
+msgctxt "dialogue"
+msgid "How can you never be fine?"
+msgstr "¿Cómo puedes no estar bien nunca?"
+
+msgctxt "dialogue"
+msgid "Neither of them laughs. Somebody turns the television up."
+msgstr "Ninguno de los dos se ríe. Alguien le sube a la tele."
+
+msgctxt "dialogue"
+msgid "A client is coming at nine, and the speakers were moved. The left and the right don't stand equally far from the chair any more."
+msgstr "A las nueve viene un cliente, y movieron los altavoces. El izquierdo y el derecho ya no están a la misma distancia de la silla."
+
+msgctxt "dialogue"
+msgid "I can hear it. It's smeared."
+msgstr "Lo oigo. Está borroso."
+
+msgctxt "dialogue"
+msgid "Everyone can hear it. I need somebody who can say by how much."
+msgstr "Todos lo oyen. Necesito a alguien que me diga por cuánto."
+
+msgctxt "dialogue"
+msgid "He took that six o'clock, and the next one, and the one after. He came straight from the last of them."
+msgstr "Aceptó aquel turno de las seis, y el siguiente, y el que siguió. Viene directo del último."
+
+msgctxt "dialogue"
+msgid "He turned down that six o'clock, and they've called less since. It's quiet, and he can count what it costs."
+msgstr "Rechazó aquel turno de las seis, y desde entonces lo llaman menos. Hay silencio, y puede contar lo que cuesta."
+
+msgctxt "dialogue"
+msgid "On the phone there's a picture from Lucía. She is on a stage, very small, holding a certificate. The caption says, it's ok, Papá was asleep too."
+msgstr "En el teléfono hay una foto de Lucía. Está en un escenario, muy chiquita, con un diploma en la mano. Abajo dice, no pasa nada, Papá también se quedó dormido."
+
+msgctxt "dialogue"
+msgid "\"Can I take ten minutes?\""
+msgstr "“¿Me da diez minutos?”"
+
+msgctxt "dialogue"
+msgid "You can take the whole day. The client is still coming at nine."
+msgstr "Te puedes tomar el día entero. El cliente viene a las nueve igual."
+
+msgctxt "dialogue"
+msgid "Put the phone away."
+msgstr "Guardar el teléfono."
+
+msgctxt "dialogue"
+msgid "Okafor sees him do it. She almost says something."
+msgstr "Okafor lo ve hacerlo. Casi dice algo."
+
+msgctxt "dialogue"
+msgid "Give me the tape measure."
+msgstr "Páseme la cinta métrica."
+
+msgctxt "dialogue"
+msgid "That's tight. That's one sound now."
+msgstr "Eso está justo. Ahora sí es un solo sonido."
+
+msgctxt "dialogue"
+msgid "The client heard it before they had their coat off. I told them it was mine."
+msgstr "El cliente lo oyó antes de quitarse el abrigo. Le dije que había sido yo."
+
+msgctxt "dialogue"
+msgid "You didn't have to do that."
+msgstr "No tenía que hacer eso."
+
+msgctxt "dialogue"
+msgid "No. Now fix it so I don't have to again."
+msgstr "No. Ahora arréglalo, para que no tenga que volver a hacerlo."
+
+msgctxt "dialogue"
+msgid "It'll do. \"It'll do\" isn't what they pay for."
+msgstr "Sirve. Pero nadie paga por “sirve”."
+
+msgctxt "dialogue"
+msgid "There's a real one now. One song, a small label. It has to be delivered by six in the morning. If the service rejects it, the label goes somewhere else. If it passes, you're paid."
+msgstr "Ahora hay uno de verdad. Una canción, un sello chico. Hay que entregarla antes de las seis de la mañana. Si el servicio la rechaza, el sello se va a otro lado. Si pasa, cobras."
+
+msgctxt "dialogue"
+msgid "His phone rings. It's Carmen. Carmen never calls. Calls are for bad news and birthdays."
+msgstr "Suena el teléfono. Es Carmen. Carmen nunca llama. Las llamadas son para malas noticias y cumpleaños."
+
+msgctxt "dialogue"
+msgid "Beto fell down at work. He was carrying boards, and he fell down."
+msgstr "Beto se cayó en el trabajo. Iba cargando tablas, y se cayó."
+
+msgctxt "dialogue"
+msgid "They're asking me what medicine he takes, and how much. Miguel, how much does he take?"
+msgstr "Me preguntan qué medicina toma, y cuánta. Miguel, ¿cuánta toma?"
+
+msgctxt "dialogue"
+msgid "\"Half. He takes half.\""
+msgstr "“La mitad. Toma la mitad.”"
+
+msgctxt "dialogue"
+msgid "It's very quiet on the other end."
+msgstr "Del otro lado no se oye nada."
+
+msgctxt "dialogue"
+msgid "\"Ask him, Tía.\""
+msgstr "“Pregúntele a él, tía.”"
+
+msgctxt "dialogue"
+msgid "He isn't talking right now."
+msgstr "Ahorita no está hablando."
+
+msgctxt "dialogue"
+msgid "The chairs are bolted to the floor. Carmen still has her laundry badge on. She has been asked twice to move her car."
+msgstr "Las sillas están atornilladas al piso. Carmen todavía trae el gafete de la lavandería. Ya le pidieron dos veces que mueva el carro."
+
+msgctxt "dialogue"
+msgid "Primo. They have a bed here just for me. Nobody's getting up out of it."
+msgstr "Primo. Aquí tienen una cama para mí solo. Nadie se tiene que levantar de ella."
+
+msgctxt "dialogue"
+msgid "Is it your heart?"
+msgstr "¿Es el corazón?"
+
+msgctxt "dialogue"
+msgid "It's everything, a little. They want me to stop lifting. I said, all right, what should I do instead? They said that's a different department."
+msgstr "Es todo, un poquito. Quieren que deje de cargar. Les dije, está bien, ¿y qué hago entonces? Me dijeron que eso es en otro departamento."
+
+msgctxt "dialogue"
+msgid "He'll be back at work on the tenth."
+msgstr "El día diez vuelve al trabajo."
+
+msgctxt "dialogue"
+msgid "The doctor said that?"
+msgstr "¿Eso dijo el doctor?"
+
+msgctxt "dialogue"
+msgid "The rent said that."
+msgstr "Eso dijo la renta."
+
+msgctxt "dialogue"
+msgid "It's twenty past one. The song is due at six, and the laptop is in his bag."
+msgstr "Es la una y veinte. La canción se entrega a las seis, y la computadora está en su mochila."
+
+msgctxt "dialogue"
+msgid "You have the face on. Go do your thing."
+msgstr "Ya traes la cara. Anda, ve a hacer lo tuyo."
+
+msgctxt "dialogue"
+msgid "Stay."
+msgstr "Quedarse."
+
+msgctxt "dialogue"
+msgid "He stays until three. They watch a program about fish with the sound off. Beto falls asleep in the middle of a sentence about the fish."
+msgstr "Se queda hasta las tres. Ven un programa de peces sin volumen. Beto se queda dormido a la mitad de una frase sobre los peces."
+
+msgctxt "dialogue"
+msgid "Go."
+msgstr "Irse."
+
+msgctxt "dialogue"
+msgid "See? I knew the face."
+msgstr "¿Ves? Yo conozco esa cara."
+
+msgctxt "dialogue"
+msgid "He says it kindly, and that's the part Miguel takes with him down the stairs."
+msgstr "Lo dice con cariño, y eso es lo que Miguel se lleva por las escaleras."
+
+msgctxt "dialogue"
+msgid "\"Why aren't you angry?\""
+msgstr "“¿Por qué no estás enojado?”"
+
+msgctxt "dialogue"
+msgid "At who?"
+msgstr "¿Con quién?"
+
+msgctxt "dialogue"
+msgid "Miguel thinks about it all the way to the studio."
+msgstr "Miguel lo piensa todo el camino al estudio."
+
+msgctxt "dialogue"
+msgid "The master is finished. It's loud, and it's good, and there's a gate that won't care about either."
+msgstr "El máster está listo. Suena fuerte, y suena bien, y hay una puerta a la que no le importa ninguna de las dos cosas."
+
+msgctxt "dialogue"
+msgid "It passed at five fifty-one. A hundred and fifty dollars, in ten working days."
+msgstr "Pasó a las cinco cincuenta y uno. Ciento cincuenta dólares, en diez días hábiles."
+
+msgctxt "dialogue"
+msgid "It passed at five fifty-one, turned down further than it had to be. Okafor noticed. A hundred and fifty dollars, in ten working days."
+msgstr "Pasó a las cinco cincuenta y uno, más bajo de lo que hacía falta. Okafor se dio cuenta. Ciento cincuenta dólares, en diez días hábiles."
+
+msgctxt "dialogue"
+msgid "It was rejected at five twenty, and passed at five fifty-eight. Fifty dollars off for the scare. A hundred, in ten working days."
+msgstr "Lo rechazaron a las cinco veinte, y pasó a las cinco cincuenta y ocho. Cincuenta dólares menos por el susto. Cien, en diez días hábiles."
+
+msgctxt "dialogue"
+msgid "It was rejected. Okafor sent it again under her own name, at five fifty-eight. No pay this time. She wrote, \"Same hours tomorrow?\" It might even be a question."
+msgstr "Lo rechazaron. Okafor lo volvió a mandar con su propio nombre, a las cinco cincuenta y ocho. Esta vez no hay paga. Escribió: “¿Mañana a la misma hora?” Hasta puede que sea una pregunta."
+
+msgctxt "dialogue"
+msgid "The rent went up by two hundred. It's six forty in the morning, and the door sticks."
+msgstr "La renta subió doscientos. Son las seis cuarenta de la mañana, y la puerta se atora."
+
+msgctxt "dialogue"
+msgid "How is he?"
+msgstr "¿Cómo está?"
+
+msgctxt "dialogue"
+msgid "Asleep. He was talking about fish."
+msgstr "Dormido. Estaba hablando de peces."
+
+msgctxt "dialogue"
+msgid "I don't know. I left."
+msgstr "No sé. Me fui."
+
+msgctxt "dialogue"
+msgid "Carmen called. He wants to know if he can keep the headphones."
+msgstr "Llamó Carmen. Beto quiere saber si se puede quedar con los audífonos."
+
+msgctxt "dialogue"
+msgid "What headphones?"
+msgstr "¿Qué audífonos?"
+
+msgctxt "dialogue"
+msgid "The ones you left on his bed."
+msgstr "Los que dejaste en su cama."
+
+msgctxt "dialogue"
+msgid "She has the letter out. She has written numbers down the side of it, and crossed some of them out."
+msgstr "Tiene la carta afuera. Ha escrito números en el margen, y ha tachado algunos."
+
+msgctxt "dialogue"
+msgid "The letter isn't under the salt any more. It's on the table, open, with numbers down the side."
+msgstr "La carta ya no está debajo del salero. Está en la mesa, abierta, con números en el margen."
+
+msgctxt "dialogue"
+msgid "She says you told them about the pills. She isn't angry. She hasn't said she isn't angry."
+msgstr "Dice que les dijiste lo de las pastillas. No está enojada. No ha dicho que no esté enojada."
+
+msgctxt "dialogue"
+msgid "Did you win?"
+msgstr "¿Ganaste?"
+
+msgctxt "dialogue"
+msgid "\"I don't know yet.\""
+msgstr "“Todavía no sé.”"
+
+msgctxt "dialogue"
+msgid "When do you know?"
+msgstr "¿Y cuándo vas a saber?"
+
+msgctxt "dialogue"
+msgid "\"It wasn't that kind of thing.\""
+msgstr "“No era una de esas cosas.”"
+
+msgctxt "dialogue"
+msgid "What kind was it?"
+msgstr "¿Entonces qué era?"
+
+msgctxt "dialogue"
+msgid "\"Ask me when I've slept.\""
+msgstr "“Pregúntame cuando haya dormido.”"
+
+msgctxt "dialogue"
+msgid "You always say that."
+msgstr "Siempre dices eso."
+
+msgctxt "dialogue"
+msgid "The phone buzzes. It's Beto."
+msgstr "Vibra el teléfono. Es Beto."
+
+msgctxt "dialogue"
+msgid "I put your sounds on. It's all behind me, primo. All of it. How do you make it go in front?"
+msgstr "Me puse tus sonidos. Todo está atrás de mí, primo. Todo. ¿Cómo le haces para que se ponga adelante?"
+
+msgctxt "dialogue"
+msgid "Rubén wakes up in the chair. He looks at the one boot, and then at the clock."
+msgstr "Rubén se despierta en la silla. Mira la bota, y luego el reloj."
+
+msgctxt "dialogue"
+msgid "Write back to Beto."
+msgstr "Contestarle a Beto."
+
+msgctxt "dialogue"
+msgid "He types for a long time. Then he deletes most of it."
+msgstr "Escribe un buen rato. Luego borra casi todo."
+
+msgctxt "dialogue"
+msgid "Untie his father's boot."
+msgstr "Desatarle la bota a su papá."
+
+msgctxt "dialogue"
+msgid "What time is it?"
+msgstr "¿Qué hora es?"
+
+msgctxt "dialogue"
+msgid "Early, Papá. You've got a minute."
+msgstr "Temprano, Papá. Tienes un minuto."
+
+msgctxt "dialogue"
+msgid "Open the laptop."
+msgstr "Abrir la computadora."
+
+msgctxt "dialogue"
+msgid "The screen is brighter than the window. Lucía pulls up a chair and watches the meters move."
+msgstr "La pantalla brilla más que la ventana. Lucía acerca una silla y mira cómo se mueven los medidores."
+
+msgctxt "dialogue"
+msgid "Outside it's getting light. Everyone in the kitchen has somewhere to be."
+msgstr "Afuera está amaneciendo. En la cocina todos tienen a dónde ir."

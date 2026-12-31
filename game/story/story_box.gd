@@ -126,7 +126,7 @@ func _process(delta: float) -> void:
 	if not is_typing():
 		return
 	_shown += delta * LETTERS
-	if _shown >= _text.text.length():
+	if _shown >= _text.get_total_character_count():
 		finish_typing()
 	else:
 		_text.visible_characters = int(_shown)

@@ -345,7 +345,7 @@ func create_action_remap_items() -> void:
 			var input_entry = remap_entry.instantiate()
 			input_entry.action = action
 			bindings_container.add_child(input_entry)
-			input_entry.label.text = tr(CogitoGlobals.cogito_settings.rebind_entries[action])
+			input_entry.label.text = CogitoGlobals.cogito_settings.rebind_entries[action]
 
 
 func _on_apply_changes_pressed() -> void:

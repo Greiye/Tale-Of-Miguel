@@ -1,0 +1,830 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "The Tale of Miguel"
+msgstr "La historia de Miguel"
+
+msgid "Audio Engineer"
+msgstr "Ingeniero de audio"
+
+msgid "The Tale of Miguel: Audio Engineer"
+msgstr "La historia de Miguel: ingeniero de audio"
+
+msgid "Mixing music in Dolby Atmos"
+msgstr "Mezclar música en Dolby Atmos"
+
+msgid "Learn what an immersive audio engineer has to hear, work out and check."
+msgstr "Aprende lo que un ingeniero de audio inmersivo tiene que oír, calcular y revisar."
+
+msgid "All courses"
+msgstr "Todos los cursos"
+
+msgid "Options"
+msgstr "Opciones"
+
+msgid "Credits"
+msgstr "Créditos"
+
+msgid "Quit"
+msgstr "Salir"
+
+msgid "Story"
+msgstr "Historia"
+
+msgid "Handbook"
+msgstr "Manual"
+
+msgid "hearing in 3D"
+msgstr "oír en 3D"
+
+msgid "room and monitoring"
+msgstr "sala y monitoreo"
+
+msgid "loudness, QC and delivery"
+msgstr "sonoridad, control de calidad y entrega"
+
+msgid "Miguel's story"
+msgstr "La historia de Miguel"
+
+msgid "chapter 1"
+msgstr "capítulo 1"
+
+msgid "Chapter 1. All four encounters, one after the other."
+msgstr "Capítulo 1. Los cuatro encuentros, uno tras otro."
+
+msgid "The unseen sound"
+msgstr "El sonido invisible"
+
+msgid "Headphones. Tell front, back, left and right by ear."
+msgstr "Con audífonos. Distingue de oído adelante, atrás, izquierda y derecha."
+
+msgid "The sound overhead"
+msgstr "El sonido de arriba"
+
+msgid "Headphones. Tell where a sound above you comes from."
+msgstr "Con audífonos. Di de dónde viene un sonido que está arriba de ti."
+
+msgid "The late wave"
+msgstr "La onda tardía"
+
+msgid "Work out the delay that lines up two speakers."
+msgstr "Calcula el retardo que alinea dos altavoces."
+
+msgid "The loudness gate"
+msgstr "La puerta de la sonoridad"
+
+msgid "Find the smallest cut that meets both limits."
+msgstr "Encuentra el recorte más pequeño que cumpla los dos límites."
+
+msgid "Read the handbook"
+msgstr "Leer el manual"
+
+msgid "look it up"
+msgstr "consultar"
+
+msgid "Directions, delays, loudness and true peak."
+msgstr "Direcciones, retardos, sonoridad y pico real."
+
+msgid "Naming a direction by ear"
+msgstr "Reconocer una dirección de oído"
+
+msgid "direction by ear"
+msgstr "dirección de oído"
+
+msgid "Hearing height"
+msgstr "Oír la altura"
+
+msgid "height by ear"
+msgstr "altura de oído"
+
+msgid "Time-aligning two speakers"
+msgstr "Alinear dos altavoces en el tiempo"
+
+msgid "time alignment"
+msgstr "alineación en el tiempo"
+
+msgid "Loudness and true peak limits"
+msgstr "Límites de sonoridad y pico real"
+
+msgid "loudness and true peak"
+msgstr "sonoridad y pico real"
+
+msgid "What the encounters ask, in short"
+msgstr "Lo que piden los encuentros, en breve"
+
+msgid "Unofficial study material. Not made or endorsed by Dolby Laboratories."
+msgstr "Material de estudio no oficial. No lo hizo ni lo avala Dolby Laboratories."
+
+msgid "Where a sound comes from"
+msgstr "De dónde viene un sonido"
+
+msgid "A direction has two angles. Azimuth goes around you: 0° is straight ahead, 90° is to one side and 180° is behind. Elevation goes up: 0° is ear height and 90° is straight above."
+msgstr "Una dirección tiene dos ángulos. El acimut va alrededor de ti: 0° es justo adelante, 90° es a un lado y 180° es atrás. La elevación va hacia arriba: 0° es la altura de los oídos y 90° es justo arriba."
+
+msgid "Left or right"
+msgstr "Izquierda o derecha"
+
+msgid "The nearer ear hears it earlier and louder. This is the easy part."
+msgstr "El oído más cercano lo oye antes y más fuerte. Esta es la parte fácil."
+
+msgid "Front, back and above"
+msgstr "Adelante, atrás y arriba"
+
+msgid "Here both ears hear the same, so only the tone helps. The outer ear changes the high end with the angle. Sounds with little high end are hard to place."
+msgstr "Aquí los dos oídos oyen lo mismo, así que solo ayuda el timbre. La oreja cambia los agudos según el ángulo. Los sonidos con pocos agudos son difíciles de ubicar."
+
+msgid "On headphones"
+msgstr "Con audífonos"
+
+msgid "Headphones imitate this with responses measured at somebody's ears. Yours are different, so mixing up front and back is common. These sounds use one measured pair of ears, not Dolby's own renderer."
+msgstr "Los audífonos lo imitan con respuestas medidas en los oídos de alguien. Los tuyos son distintos, así que es común confundir adelante y atrás. Estos sonidos usan un solo par de oídos medido, no el renderizador de Dolby."
+
+msgid "Lining up speakers"
+msgstr "Alinear altavoces"
+
+msgid "Every speaker should reach the listening position at the same moment. When one stands nearer, it gets a delay."
+msgstr "El sonido de todos los altavoces debe llegar a la posición de escucha en el mismo momento. Cuando uno está más cerca, se le pone un retardo."
+
+msgid "The sum"
+msgstr "La cuenta"
+
+msgid "Delay in ms = difference in metres ÷ 343 × 1000. Sound needs about 2.9 ms for each metre. At 48 kHz, one millisecond is 48 samples."
+msgstr "Retardo en ms = diferencia en metros ÷ 343 × 1000. El sonido tarda unos 2.9 ms por cada metro. A 48 kHz, un milisegundo son 48 muestras."
+
+msgid "The usual mistake"
+msgstr "El error de siempre"
+
+msgid "Using a speaker's whole distance. Only the difference counts, because the rest of the way is the same for both."
+msgstr "Usar toda la distancia de un altavoz. Solo cuenta la diferencia, porque el resto del camino es igual para los dos."
+
+msgid "In a real room"
+msgstr "En una sala de verdad"
+
+msgid "The speakers are matched in level too, with pink noise and a meter at the listening position."
+msgstr "Los altavoces también se igualan en nivel, con ruido rosa y un medidor en la posición de escucha."
+
+msgid "Loudness and true peak"
+msgstr "Sonoridad y pico real"
+
+msgid "Integrated loudness is how loud the whole piece is, in LKFS. True peak is the highest point the wave reaches between samples too, in dBTP."
+msgstr "La sonoridad integrada (integrated loudness) es qué tan fuerte suena la pieza entera, en LKFS. El pico real (true peak) es el punto más alto que alcanza la onda, también entre muestras, en dBTP."
+
+msgid "The limits"
+msgstr "Los límites"
+
+msgid "For Dolby Atmos music, Apple Music asks for at most −18 LKFS and at most −1 dBTP. Other services and film or TV have limits of their own, so check the delivery specification each time."
+msgstr "Para música en Dolby Atmos, Apple Music pide como máximo −18 LKFS y como máximo −1 dBTP. Otros servicios, el cine y la televisión tienen sus propios límites, así que revisa cada vez la especificación de entrega."
+
+msgid "One cut for both"
+msgstr "Un recorte para los dos"
+
+msgid "Turning the whole mix down by 1 dB lowers both readings by 1 dB. Work out how far each is over its limit. The larger number is the cut."
+msgstr "Bajar toda la mezcla 1 dB baja las dos lecturas 1 dB. Calcula cuánto pasa cada una de su límite. El número mayor es el recorte."
+
+msgid "When only the peak is over"
+msgstr "Cuando solo se pasa el pico"
+
+msgid "In a real mix, a limiter on the peaks may be better than turning everything down. The gate in the game only knows the volume control."
+msgstr "En una mezcla de verdad, un limitador en los picos puede ser mejor que bajarlo todo. La puerta del juego solo conoce el control de volumen."
+
+msgid "Contents"
+msgstr "Contenido"
+
+msgid "‹  Back"
+msgstr "‹  Atrás"
+
+msgid "Turn  ›"
+msgstr "Pasar  ›"
+
+msgid "Close (F1)"
+msgstr "Cerrar (F1)"
+
+msgid "Something is coming"
+msgstr "Algo se acerca"
+
+msgid "It's coming this way"
+msgstr "Viene hacia aquí"
+
+msgid "The master is on its way"
+msgstr "El máster va en camino"
+
+msgid "Put the shield there"
+msgstr "Poner ahí el escudo"
+
+msgid "Fire"
+msgstr "Disparar"
+
+msgid "Send it through"
+msgstr "Mandarlo a la puerta"
+
+msgid "Something flies at you that you can't see. All you have is the sound of it, and a shield you can put in one place."
+msgstr "Algo vuela hacia ti y no lo puedes ver. Solo tienes su sonido y un escudo que puedes poner en un lugar."
+
+msgid "Put on headphones, the right way round. Try the sounds below first, for as long as you like."
+msgstr "Ponte los audífonos, cada lado en su oído. Antes de empezar, prueba los sonidos de abajo todo el tiempo que quieras."
+
+msgid "Two speakers stand at different distances. Their waves only stop what is coming when they arrive at the same moment."
+msgstr "Dos altavoces están a distancias distintas. Sus ondas solo detienen lo que viene si llegan en el mismo momento."
+
+msgid "Work out how long the nearer one has to wait. Have paper or a calculator ready."
+msgstr "Calcula cuánto tiene que esperar el más cercano. Ten a la mano papel o una calculadora."
+
+msgid "Every master has to fit under two bars: one for its loudness and one for its true peak. Too high, and it brings the gate down."
+msgstr "Todo máster tiene que caber debajo de dos barras: una para su sonoridad y otra para su pico real. Si es demasiado alto, hace caer la puerta."
+
+msgid "Turn it down just enough. The limits are the ones Apple Music sets for Dolby Atmos."
+msgstr "Bájalo solo lo necesario. Los límites son los que pone Apple Music para Dolby Atmos."
+
+msgid "Go"
+msgstr "Empezar"
+
+msgid "Not now"
+msgstr "Ahora no"
+
+msgid "Everything stands still, and so does the clock."
+msgstr "Todo está detenido, y el reloj también."
+
+msgid "Leave"
+msgstr "Salir"
+
+msgid "Slowed down, so you have time to work it out."
+msgstr "En cámara lenta, para que tengas tiempo de resolverlo."
+
+msgid "Slowed down, and it waits for you."
+msgstr "En cámara lenta, y te espera."
+
+msgid "Readings"
+msgstr "Lecturas"
+
+msgid "Measured"
+msgstr "Medidas"
+
+msgid "a number"
+msgstr "un número"
+
+msgid "Hear it again"
+msgstr "Oírlo otra vez"
+
+msgid "Hear your answer"
+msgstr "Oír tu respuesta"
+
+msgid "Compare: in front"
+msgstr "Comparar: al frente"
+
+msgid "Comparing is fine. It then counts as practice."
+msgstr "Puedes comparar. Entonces cuenta como práctica."
+
+msgid "Pause"
+msgstr "Pausa"
+
+msgid "You take nothing."
+msgstr "No recibes daño."
+
+msgid "You take nothing. It isn't counted, because you had just seen how."
+msgstr "No recibes daño. No cuenta, porque acababas de ver cómo se hace."
+
+msgid "You take nothing. You compared, so it counts as practice."
+msgstr "No recibes daño. Comparaste, así que cuenta como práctica."
+
+msgid "Write this one as a number."
+msgstr "Escríbelo como un número."
+
+msgid "Mark one of them first."
+msgstr "Primero marca una opción."
+
+msgid "Loudness"
+msgstr "Sonoridad"
+
+msgid "True peak"
+msgstr "Pico real"
+
+msgid "Limit"
+msgstr "Límite"
+
+msgid "It came from here"
+msgstr "Vino de aquí"
+
+msgid "Your shield"
+msgstr "Tu escudo"
+
+msgid "In front"
+msgstr "Al frente"
+
+msgid "To the left"
+msgstr "A la izquierda"
+
+msgid "To the right"
+msgstr "A la derecha"
+
+msgid "Behind"
+msgstr "Atrás"
+
+msgid "Straight above"
+msgstr "Justo arriba"
+
+msgid "High, front left"
+msgstr "Arriba, adelante a la izquierda"
+
+msgid "High, front right"
+msgstr "Arriba, adelante a la derecha"
+
+msgid "High, back left"
+msgstr "Arriba, atrás a la izquierda"
+
+msgid "High, back right"
+msgstr "Arriba, atrás a la derecha"
+
+msgid "in front"
+msgstr "al frente"
+
+msgid "to the left"
+msgstr "a la izquierda"
+
+msgid "to the right"
+msgstr "a la derecha"
+
+msgid "behind"
+msgstr "atrás"
+
+msgid "straight above"
+msgstr "justo arriba"
+
+msgid "high, front left"
+msgstr "arriba, adelante a la izquierda"
+
+msgid "high, front right"
+msgstr "arriba, adelante a la derecha"
+
+msgid "high, back left"
+msgstr "arriba, atrás a la izquierda"
+
+msgid "high, back right"
+msgstr "arriba, atrás a la derecha"
+
+msgid "Something is coming that you can't see, but you can hear it. You look straight ahead. Listen on headphones, and put the shield on the side it comes from."
+msgstr "Viene algo que no puedes ver, pero sí oír. Tú miras al frente. Escucha con audífonos y pon el escudo del lado de donde viene."
+
+msgid "First left or right: which ear is louder, and which hears it first? With no difference, it lies on the line that runs in front, above and behind."
+msgstr "Primero, izquierda o derecha: ¿en qué oído suena más fuerte y cuál lo oye antes? Si no hay diferencia, está en la línea que pasa por adelante, arriba y atrás."
+
+msgid "More in the left ear"
+msgstr "Más en el oído izquierdo"
+
+msgid "More in the right ear"
+msgstr "Más en el oído derecho"
+
+msgid "The same in both ears"
+msgstr "Igual en los dos oídos"
+
+msgid "Then front or back. The outer ear shades what comes from behind, so there the high end is duller. In front it is clearer."
+msgstr "Luego, adelante o atrás. La oreja tapa lo que viene de atrás, así que ahí los agudos suenan más apagados. Al frente son más claros."
+
+msgid "Clear high end → in front"
+msgstr "Agudos claros → al frente"
+
+msgid "Duller high end → behind"
+msgstr "Agudos apagados → atrás"
+
+msgid "Far to one side → no question here"
+msgstr "Muy a un lado → aquí no hay duda"
+
+msgid "Then the height. The folds of the outer ear change the colour of the high end with the angle. Go by how the tone compares with a sound in front, not by loudness."
+msgstr "Luego, la altura. Los pliegues de la oreja cambian el color de los agudos según el ángulo. Guíate por el timbre comparado con un sonido al frente, no por el volumen."
+
+msgid "In a mix, this is a panner position: an angle around you, the azimuth, and an angle up, the elevation."
+msgstr "En una mezcla, esto es una posición del panorama: un ángulo alrededor de ti, el acimut, y un ángulo hacia arriba, la elevación."
+
+msgid "You heard it"
+msgstr "Lo oíste"
+
+msgid "The shield was on the right side."
+msgstr "El escudo estaba en el lado correcto."
+
+msgid "The right side, the wrong place"
+msgstr "El lado correcto, el lugar equivocado"
+
+msgid "It came from somewhere else"
+msgstr "Vino de otro lado"
+
+msgid "Too late"
+msgstr "Demasiado tarde"
+
+msgid "It got here before there was an answer."
+msgstr "Llegó antes de que hubiera respuesta."
+
+msgid "Both speakers fire at the same moment, but the left one stands nearer. Two waves that arrive together stop what is coming. One after the other, they don't. Delay the nearer speaker so that both arrive as one."
+msgstr "Los dos altavoces disparan en el mismo momento, pero el izquierdo está más cerca. Dos ondas que llegan juntas detienen lo que viene. Una tras otra, no. Retarda el altavoz más cercano para que las dos lleguen como una sola."
+
+msgid "Both speakers fire at the same moment, but the right one stands nearer. Two waves that arrive together stop what is coming. One after the other, they don't. Delay the nearer speaker so that both arrive as one."
+msgstr "Los dos altavoces disparan en el mismo momento, pero el derecho está más cerca. Dos ondas que llegan juntas detienen lo que viene. Una tras otra, no. Retarda el altavoz más cercano para que las dos lleguen como una sola."
+
+msgid "Left speaker"
+msgstr "Altavoz izquierdo"
+
+msgid "Right speaker"
+msgstr "Altavoz derecho"
+
+msgid "Speed of sound"
+msgstr "Velocidad del sonido"
+
+msgid "Sample rate"
+msgstr "Frecuencia de muestreo"
+
+msgid "Delay for the left speaker"
+msgstr "Retardo del altavoz izquierdo"
+
+msgid "Delay for the right speaker"
+msgstr "Retardo del altavoz derecho"
+
+msgid "samples"
+msgstr "muestras"
+
+msgid "The delay goes from 0 to 2400 samples."
+msgstr "El retardo va de 0 a 2400 muestras."
+
+msgid "The delay goes from 0 to 50 ms."
+msgstr "El retardo va de 0 a 50 ms."
+
+msgid "Only the difference in distance matters. The rest of the way is the same for both."
+msgstr "Solo importa la diferencia de distancia. El resto del camino es igual para los dos."
+
+msgid "Time is distance divided by speed. Times 1000 makes milliseconds of seconds. That's about 2.9 ms for each metre."
+msgstr "El tiempo es la distancia entre la velocidad. Por 1000, los segundos se vuelven milisegundos. Son unos 2.9 ms por cada metro."
+
+msgid "At 48 kHz there are 48 samples in each millisecond."
+msgstr "A 48 kHz hay 48 muestras en cada milisegundo."
+
+msgid "As one"
+msgstr "Como una sola"
+
+msgid "Both waves arrived together."
+msgstr "Las dos ondas llegaron juntas."
+
+msgid "Nearly together"
+msgstr "Casi juntas"
+
+msgid "One after the other"
+msgstr "Una tras otra"
+
+msgid "That was one speaker's whole travel time."
+msgstr "Ese era el tiempo de todo el camino de un altavoz."
+
+msgid "Only the difference counts."
+msgstr "Solo cuenta la diferencia."
+
+msgid "That was in seconds."
+msgstr "Eso estaba en segundos."
+
+msgid "That was in milliseconds, not in samples."
+msgstr "Eso estaba en milisegundos, no en muestras."
+
+msgid "The gate lets a master through when both readings are at or below their limits. Turning the whole mix down by 1 dB lowers both by 1 dB. What is the smallest cut that gets this one through? If it already passes, write 0."
+msgstr "La puerta deja pasar un máster cuando las dos lecturas están en su límite o por debajo. Bajar toda la mezcla 1 dB baja las dos 1 dB. ¿Cuál es el recorte más pequeño que hace pasar a este? Si ya pasa, escribe 0."
+
+msgid "Integrated loudness"
+msgstr "Sonoridad integrada"
+
+msgid "Loudest allowed"
+msgstr "Máxima permitida"
+
+msgid "Highest allowed"
+msgstr "Máximo permitido"
+
+msgid "Turn it down by"
+msgstr "Bajarlo"
+
+msgid "Write the cut without a minus, from 0 to 24 dB."
+msgstr "Escribe el recorte sin signo menos, de 0 a 24 dB."
+
+msgid "How far is the loudness over its limit? Below zero means it has room to spare."
+msgstr "¿Cuánto pasa la sonoridad de su límite? Menos de cero quiere decir que le sobra espacio."
+
+msgid "The same for the true peak."
+msgstr "Lo mismo con el pico real."
+
+msgid "One cut has to cure both, so the larger one decides."
+msgstr "Un solo recorte tiene que arreglar los dos, así que decide el mayor."
+
+msgid "Neither is over. At the limit still passes, so nothing has to change."
+msgstr "Ninguno se pasa. Justo en el límite también pasa, así que no hay que cambiar nada."
+
+msgid "Through the gate"
+msgstr "Pasó la puerta"
+
+msgid "Both readings are within their limits, and nothing was given away."
+msgstr "Las dos lecturas están dentro de sus límites, y no se perdió nada."
+
+msgid "Through, but too quiet"
+msgstr "Pasó, pero demasiado bajo"
+
+msgid "Turned away"
+msgstr "Rechazado"
+
+msgid "Another"
+msgstr "Otro"
+
+msgid "Back"
+msgstr "Volver"
+
+msgid "See how it goes"
+msgstr "Ver cómo se hace"
+
+msgid "Go on"
+msgstr "Seguir"
+
+msgid "How it goes"
+msgstr "Cómo se hace"
+
+msgid "Rewind"
+msgstr "Rebobinar"
+
+msgid "REWIND"
+msgstr "REBOBINAR"
+
+msgid "Move on"
+msgstr "Continuar"
+
+msgid "That was as much as you could take. It can't be run back from here."
+msgstr "Eso fue todo lo que podías aguantar. Desde aquí ya no se puede rebobinar."
+
+msgid "Rewind starts the same one over, with the same numbers. What you lost stays lost. Getting it right now earns nothing, because you've just seen how. The same kind comes back another time, with new numbers."
+msgstr "Rebobinar empieza otra vez el mismo, con los mismos números. Lo que perdiste, perdido está. Acertar ahora no cuenta, porque acabas de ver cómo se hace. Otro igual vuelve en otro momento, con números nuevos."
+
+msgid "Space or click to skip"
+msgstr "Espacio o clic para saltar"
+
+msgid "You"
+msgstr "Tú"
+
+msgid "No timer"
+msgstr "Sin reloj"
+
+msgid "Clear"
+msgstr "Limpiar"
+
+msgid "Erase"
+msgstr "Borrar"
+
+msgid "Paused"
+msgstr "En pausa"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Saved"
+msgstr "Guardado"
+
+msgid "Timer"
+msgstr "Reloj"
+
+msgid "A minute less"
+msgstr "Un minuto menos"
+
+msgid "A minute more"
+msgstr "Un minuto más"
+
+msgid "1 minute"
+msgstr "1 minuto"
+
+msgid "Off. It drifts, and waits just short of you."
+msgstr "Apagado. Se acerca despacio y te espera a un paso de ti."
+
+msgid "You have played chapter 1 to the end."
+msgstr "Jugaste el capítulo 1 hasta el final."
+
+msgid "Play it again"
+msgstr "Jugarlo otra vez"
+
+msgid "Back to the menu"
+msgstr "Volver al menú"
+
+msgid "Start over"
+msgstr "Empezar de nuevo"
+
+msgid "End of chapter 1"
+msgstr "Fin del capítulo 1"
+
+msgid "Tap, click or space"
+msgstr "Toca, haz clic o pulsa espacio"
+
+msgid "Skip scene"
+msgstr "Saltar escena"
+
+msgid "Monday, twenty to six in the morning"
+msgstr "Lunes, veinte para las seis de la mañana"
+
+msgid "Monday, noon"
+msgstr "Lunes, mediodía"
+
+msgid "Tuesday, two in the morning"
+msgstr "Martes, dos de la mañana"
+
+msgid "Tuesday, four in the morning"
+msgstr "Martes, cuatro de la mañana"
+
+msgid "Saturday evening"
+msgstr "Sábado en la noche"
+
+msgid "Two weeks later, seven in the morning"
+msgstr "Dos semanas después, siete de la mañana"
+
+msgid "Thursday, a quarter past nine in the evening"
+msgstr "Jueves, nueve y cuarto de la noche"
+
+msgid "Friday, one in the morning"
+msgstr "Viernes, una de la mañana"
+
+msgid "Friday, twenty to seven in the morning"
+msgstr "Viernes, veinte para las siete de la mañana"
+
+msgid "tomorrow"
+msgstr "mañana"
+
+msgid "Click to go on"
+msgstr "Haz clic para seguir"
+
+msgid "Ready?"
+msgstr "¿Seguimos?"
+
+msgid "Click to go on. Esc frees the mouse again."
+msgstr "Haz clic para seguir. Esc vuelve a soltar el ratón."
+
+msgid "Getting ready"
+msgstr "Preparando"
+
+msgid "Only the first visit takes this long: up to a minute, depending on your computer."
+msgstr "Solo la primera visita tarda tanto: hasta un minuto, según tu computadora."
+
+msgid "Your game is kept in this browser, on this computer. A private window forgets it, and so does clearing the browser's data."
+msgstr "Tu partida se guarda en este navegador, en esta computadora. Una ventana privada la olvida, y también se pierde si borras los datos del navegador."
+
+msgid "This browser won't let the game keep anything. You can play, but your progress will be gone when you close or reload the page. A normal window instead of a private one usually helps."
+msgstr "Este navegador no deja que el juego guarde nada. Puedes jugar, pero tu avance se perderá al cerrar o recargar la página. Casi siempre ayuda usar una ventana normal en vez de una privada."
+
+msgid "Click to start"
+msgstr "Haz clic para empezar"
+
+msgid "TAB_GAMEPLAY"
+msgstr "Juego"
+
+msgid "TAB_GRAPHICS"
+msgstr "Gráficos"
+
+msgid "TAB_AUDIO"
+msgstr "Audio"
+
+msgid "TAB_BINDINGS"
+msgstr "Controles"
+
+msgid "LAB_LANGUAGE"
+msgstr "Idioma"
+
+msgid "LAB_HEADBOB"
+msgstr "Balanceo de la cámara"
+
+msgid "LAB_MOUSE_SENS"
+msgstr "Sensibilidad del ratón"
+
+msgid "BTN_INVERT_Y"
+msgstr "Invertir eje Y"
+
+msgid "Inverts looking up and down direction."
+msgstr "Invierte la dirección al mirar hacia arriba y hacia abajo."
+
+msgid "BTN_TOGGLE_CROUCH"
+msgstr "Agacharse con un toque"
+
+msgid "LAB_GAMEPAD_SETTINGS"
+msgstr "Ajustes del mando"
+
+msgid "LAB_LOOK_SENSITIVITY"
+msgstr "Sensibilidad al mirar"
+
+msgid "LAB_RESOLUTION"
+msgstr "Resolución"
+
+msgid "LAB_FULLSCREEN_MODE"
+msgstr "Pantalla completa"
+
+msgid "LAB_2D_Anti_Aliasing"
+msgstr "Suavizado 2D"
+
+msgid "Smooth out edges of 2D objects"
+msgstr "Suaviza los bordes de los objetos 2D"
+
+msgid "LAB_3D_Anti_Aliasing"
+msgstr "Suavizado 3D"
+
+msgid "Smooths out edges of 3D objects"
+msgstr "Suaviza los bordes de los objetos 3D"
+
+msgid "Off"
+msgstr "Apagado"
+
+msgid "LAB_UI_SCALE"
+msgstr "Tamaño de la interfaz"
+
+msgid "BTN_VSYNC"
+msgstr "Sincronización vertical"
+
+msgid "Syncs Games Frame Rate with Displays Refresh Rate"
+msgstr "Sincroniza los cuadros del juego con la frecuencia de la pantalla"
+
+msgid "SFX Volume"
+msgstr "Volumen de efectos"
+
+msgid "Music Volume"
+msgstr "Volumen de la música"
+
+msgid "Restore Defaults"
+msgstr "Restaurar valores"
+
+msgid "BTN_APPLY_CHANGES"
+msgstr "Aplicar cambios"
+
+msgid "SEPARATOR_MOVEMENT"
+msgstr "MOVIMIENTO"
+
+msgid "SEPARATOR_ACTIONS"
+msgstr "ACCIONES"
+
+msgid "SEPARATOR_MENUES"
+msgstr "MENÚS"
+
+msgid "INPUT_move_forward"
+msgstr "Avanzar"
+
+msgid "INPUT_move_backward"
+msgstr "Retroceder"
+
+msgid "INPUT_move_left"
+msgstr "Ir a la izquierda"
+
+msgid "INPUT_move_right"
+msgstr "Ir a la derecha"
+
+msgid "INPUT_jump"
+msgstr "Saltar"
+
+msgid "INPUT_crouch"
+msgstr "Agacharse"
+
+msgid "INPUT_primary_action"
+msgstr "Acción principal"
+
+msgid "INPUT_secondary_action"
+msgstr "Acción secundaria"
+
+msgid "INPUT_interact_1"
+msgstr "Interactuar 1"
+
+msgid "INPUT_interact_2"
+msgstr "Interactuar 2"
+
+msgid "INPUT_reload"
+msgstr "Recargar"
+
+msgid "INPUT_quickslot_1"
+msgstr "Acceso rápido 1"
+
+msgid "INPUT_quickslot_2"
+msgstr "Acceso rápido 2"
+
+msgid "INPUT_quickslot_3"
+msgstr "Acceso rápido 3"
+
+msgid "INPUT_quickslot_4"
+msgstr "Acceso rápido 4"
+
+msgid "INPUT_quickslot_prev"
+msgstr "Acceso rápido anterior"
+
+msgid "INPUT_quickslot_next"
+msgstr "Acceso rápido siguiente"
+
+msgid "INPUT_pause"
+msgstr "Menú de pausa"
+
+msgid "INPUT_inventory"
+msgstr "Inventario"
+
+msgid "INPUT_item_quick_drop"
+msgstr "Soltar objeto"
+
+msgid "INPUT_item_move"
+msgstr "Mover objeto"
+
+msgid "INPUT_item_use"
+msgstr "Usar objeto"
+
+msgid "INPUT_item_rotate"
+msgstr "Girar objeto"
+
+msgid "INPUT_change_ammo_type"
+msgstr "Cambiar munición"
+
+msgid "Nothing to go over today. Something comes back tomorrow."
+msgstr "Hoy no hay nada que repasar. Algo vuelve mañana."
