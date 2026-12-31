@@ -1,0 +1,246 @@
+~ kitchen
+The front door sticks. Miguel puts his shoulder to it, the way everyone here does.
+Elena: Shoes. Your father's asleep.
+Miguel: On the chair again?
+Elena: He sat down to take his boots off. That's as far as he got.
+Rubén has one boot on. His second shift starts in three hours.
+Lucía: You smell like cardboard.
+Miguel: Eleven hours of it. Why are you up?
+Lucía: Homework. It's quiet now.
+Elena: There's rice. Don't finish it, your father hasn't eaten.
+There is a letter under the salt. It has been opened, folded, and opened again.
+- Read the letter.
+	The rent goes up by two hundred a month. The first of the month is in nineteen days.
+	Miguel: When were you going to tell me?
+	Elena: When you'd slept.
+	do story.remember("letter", "read")
+- Leave it where it is.
+	Elena sees him see it. Neither of them says anything.
+	do story.remember("letter", "left")
+Elena: I have the offices until two, then Mrs. Hale's mother until nine. Lucía, the bus.
+Miguel: Mamá, sit down for five minutes.
+Elena: If I sit down I'm your father.
+do stage.gone("Elena")
+The door sticks. She puts her shoulder to it.
+Lucía: Nobody did anything wrong, right? We're not in trouble?
+- "No. Nobody did anything wrong."
+	Lucía: Then why is it like this?
+- "Go catch your bus."
+	Lucía: That's what Mamá says too.
+do stage.gone("Lucía")
+Miguel eats half the rice. On his phone is a message he has read nine times. A studio across the river needs somebody who can learn Atmos, fast. Trial basis. No pay until the work passes.
+=> END
+
+~ site
+Beto: Look at you. The dead walk.
+Miguel: I'm off. I was off. They called me for tonight again.
+Beto: So say no.
+Miguel: Who says no?
+Beto: Me. All the time. They wanted me for crew lead, did I tell you? More money, more phone calls. I said no thank you, I'll carry the boards.
+He laughs, and the laugh turns into coughing. It goes on for longer than a cough should.
+Miguel: How long have you had that?
+Beto: It's dust. It's a building site, primo, it's made of dust.
+He opens and closes his left hand, as if it belonged to someone else.
+- "What did the doctor say?"
+	Beto: To take it easy. So I'm taking it easy. See? I'm sitting.
+	do story.remember("asked", "doctor")
+- "You could do more than carry boards."
+	Beto: Sure. And then what? I'd be a tired man with a clipboard.
+	do story.remember("asked", "more")
+Beto: Come work here. I'll talk to the foreman. Same pay every Friday, home by five.
+Miguel: There's this studio thing.
+Beto: Does it pay?
+Miguel: Not yet.
+Beto: Mine pays Friday.
+He holds out his hand for the headphones. Miguel gives them to him and plays one of the practice sounds.
+Beto: Behind me.
+Miguel: That took me a week.
+Beto: Things come from behind you here. You learn or you don't. Is that the whole job? Knowing where it is?
+Miguel: It's the first part.
+Beto gives the headphones back. He doesn't ask about the second part.
+=> END
+
+~ studio
+Okafor: You're the warehouse.
+Miguel: Miguel.
+Okafor: I've had four people on trial this year. Two were better than you'll be for a long time. They stopped coming.
+Okafor: The room is free from two to five in the morning, because nobody wants it from two to five in the morning. You can have that.
+Miguel: I get off at one.
+Okafor: Then you'll be early.
+- "What happens if I'm not good enough?"
+	Okafor: Then I'll tell you, and you'll have lost some sleep.
+- "Will it lead to anything?"
+	Okafor: I don't know. Anyone who says they do is selling a course.
+Okafor: Headphones on. Something is going to come at you, and you won't see it. Tell me where it is.
+He is so tired that the walls seem to move. When the sound comes, it isn't a sound. It's something in the dark, and it knows where he is.
+=> END
+
+~ first_night
+if story.went("bearing") == "right"
+	Okafor: Good. Once is luck. Do it when you've been up for twenty hours.
+	Miguel: I have been up for twenty hours.
+	Okafor: Then do it tomorrow.
+elif story.went("bearing") == "again"
+	Okafor: You got there on the second try. A client hears the first one.
+elif story.went("bearing") == "near"
+	Okafor: Right side, wrong place. Front and back sit equally far from both ears. Only the tone gives them away.
+	Miguel: I thought I had it.
+	Okafor: Everyone thinks they have it. That's why we check.
+else
+	Okafor: No.
+	She lets the word stand there. It's four in the morning, and there is nothing to put next to it.
+	Okafor: Again tomorrow, if there's a tomorrow. That's up to you.
+His phone lights up on the desk. The warehouse. They're short for the six o'clock.
+- Answer it.
+	Miguel: Yeah. Yeah, I can be there.
+	Okafor doesn't look up. She has seen this part before.
+	do story.remember("shift", "took")
+- Turn it face down.
+	It lights up twice more. Each time is about ninety dollars.
+	do story.remember("shift", "refused")
+Okafor: One more before you go. This time it's over your head.
+=> END
+
+~ house
+Tía Carmen's house has two bedrooms and nine people in it. The beds are never cold. Somebody is always getting up when somebody is lying down.
+Carmen: Miguel! Eat. Stand there, there's room there. Move the boots.
+Miguel: Happy birthday, Tía.
+Carmen: Is it? I have to be at the hospital laundry at ten. Sing fast.
+if story.went("height") == "right"
+	He was right about the sound overhead. He'd like to tell somebody. The television is on, a baby is crying, and two people are asking who has the car.
+else
+	He was wrong about the sound overhead. He can still hear it. Upstairs somebody is walking around, getting ready for work.
+Beto has the good chair. Nobody seems to mind.
+Beto: Smell that. Pork, onions, everybody's shoes. What else do you want?
+On the shelf behind him is a pill bottle and a kitchen knife. The pills have been cut in half.
+Miguel: You're halving them.
+Beto: They last twice as long. That's math. You like math.
+Miguel: Your mother is sixty-one, and she's leaving for her second job in an hour.
+Beto: And tomorrow she'll come home, and I'll have made the eggs. I'm here, primo. When was the last time you saw your sister awake?
+- "I'm doing this for her."
+	Beto: Does she know that?
+	do story.remember("said", "for_her")
+- "Don't you want out of here?"
+	Beto: Out to where?
+	He really is asking. He waits for an answer.
+	do story.remember("said", "out")
+- Say nothing.
+	Beto: Yeah.
+	do story.remember("said", "nothing")
+Carmen: No fighting on my birthday. Beto, your medicine.
+Beto: I took it.
+Carmen: He took it.
+do stage.gone("Carmen")
+She says it to Miguel, not to Beto. Then she looks for her other shoe.
+Miguel: How can you be fine with this?
+Beto: How can you never be fine?
+Neither of them laughs. Somebody turns the television up.
+=> END
+
+~ room
+Okafor: A client is coming at nine, and the speakers were moved. The left and the right don't stand equally far from the chair any more.
+Miguel: I can hear it. It's smeared.
+Okafor: Everyone can hear it. I need somebody who can say by how much.
+if story.chose("shift") == "took"
+	He took that six o'clock, and the next one, and the one after. He came straight from the last of them.
+else
+	He turned down that six o'clock, and they've called less since. It's quiet, and he can count what it costs.
+On the phone there's a picture from Lucía. She is on a stage, very small, holding a certificate. The caption says, it's ok, Papá was asleep too.
+- "Can I take ten minutes?"
+	Okafor: You can take the whole day. The client is still coming at nine.
+- Put the phone away.
+	Okafor sees him do it. She almost says something.
+Miguel: Give me the tape measure.
+=> END
+
+~ call
+if story.went("delay") == "right"
+	Okafor: That's tight. That's one sound now.
+elif story.went("delay") == "miss"
+	Okafor: The client heard it before they had their coat off. I told them it was mine.
+	Miguel: You didn't have to do that.
+	Okafor: No. Now fix it so I don't have to again.
+else
+	Okafor: It'll do. "It'll do" isn't what they pay for.
+Okafor: There's a real one now. One song, a small label. It has to be delivered by six in the morning. If the service rejects it, the label goes somewhere else. If it passes, you're paid.
+His phone rings. It's Carmen. Carmen never calls. Calls are for bad news and birthdays.
+Carmen: Beto fell down at work. He was carrying boards, and he fell down.
+Carmen: They're asking me what medicine he takes, and how much. Miguel, how much does he take?
+- "Half. He takes half."
+	It's very quiet on the other end.
+	do story.remember("told", "yes")
+- "Ask him, Tía."
+	Carmen: He isn't talking right now.
+	do story.remember("told", "no")
+=> END
+
+~ hospital
+The chairs are bolted to the floor. Carmen still has her laundry badge on. She has been asked twice to move her car.
+Beto: Primo. They have a bed here just for me. Nobody's getting up out of it.
+Miguel: Is it your heart?
+Beto: It's everything, a little. They want me to stop lifting. I said, all right, what should I do instead? They said that's a different department.
+Carmen: He'll be back at work on the tenth.
+Miguel: The doctor said that?
+Carmen: The rent said that.
+It's twenty past one. The song is due at six, and the laptop is in his bag.
+Beto: You have the face on. Go do your thing.
+- Stay.
+	He stays until three. They watch a program about fish with the sound off. Beto falls asleep in the middle of a sentence about the fish.
+	do story.remember("night", "stayed")
+- Go.
+	Beto: See? I knew the face.
+	He says it kindly, and that's the part Miguel takes with him down the stairs.
+	do story.remember("night", "went")
+- "Why aren't you angry?"
+	Beto: At who?
+	Miguel thinks about it all the way to the studio.
+	do story.remember("night", "asked")
+The master is finished. It's loud, and it's good, and there's a gate that won't care about either.
+=> END
+
+~ table
+if story.went("limits") == "right"
+	It passed at five fifty-one. A hundred and fifty dollars, in ten working days.
+elif story.went("limits") == "near"
+	It passed at five fifty-one, turned down further than it had to be. Okafor noticed. A hundred and fifty dollars, in ten working days.
+elif story.went("limits") == "again"
+	It was rejected at five twenty, and passed at five fifty-eight. Fifty dollars off for the scare. A hundred, in ten working days.
+else
+	It was rejected. Okafor sent it again under her own name, at five fifty-eight. No pay this time. She wrote, "Same hours tomorrow?" It might even be a question.
+The rent went up by two hundred. It's six forty in the morning, and the door sticks.
+Elena: How is he?
+if story.chose("night") == "stayed"
+	Miguel: Asleep. He was talking about fish.
+else
+	Miguel: I don't know. I left.
+Elena: Carmen called. He wants to know if he can keep the headphones.
+Miguel: What headphones?
+Elena: The ones you left on his bed.
+if story.chose("letter") == "read"
+	She has the letter out. She has written numbers down the side of it, and crossed some of them out.
+else
+	The letter isn't under the salt any more. It's on the table, open, with numbers down the side.
+if story.chose("told") == "yes"
+	Elena: She says you told them about the pills. She isn't angry. She hasn't said she isn't angry.
+Lucía: Did you win?
+- "I don't know yet."
+	Lucía: When do you know?
+- "It wasn't that kind of thing."
+	Lucía: What kind was it?
+- "Ask me when I've slept."
+	Lucía: You always say that.
+The phone buzzes. It's Beto.
+Beto: I put your sounds on. It's all behind me, primo. All of it. How do you make it go in front?
+Rubén wakes up in the chair. He looks at the one boot, and then at the clock.
+- Write back to Beto.
+	He types for a long time. Then he deletes most of it.
+	do story.remember("end", "beto")
+- Untie his father's boot.
+	Rubén: What time is it?
+	Miguel: Early, Papá. You've got a minute.
+	do story.remember("end", "boot")
+- Open the laptop.
+	The screen is brighter than the window. Lucía pulls up a chair and watches the meters move.
+	do story.remember("end", "laptop")
+Outside it's getting light. Everyone in the kitchen has somewhere to be.
+=> END

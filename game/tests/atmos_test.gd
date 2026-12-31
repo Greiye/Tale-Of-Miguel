@@ -275,7 +275,7 @@ func _check_scene(kind: String) -> void:
 
 func _check_menu() -> void:
 	get_window().size = Vector2i(1920, 1080)
-	for entry in Course.called("atmos").entries.filter(func(e): return e.has("opens")):
+	for entry in Course.called("atmos").entries.filter(func(e): return e.has("kind")):
 		Course.last_open = ""
 		get_tree().change_scene_to_file("res://addons/cogito/EasyMenus/Scenes/main_menu.tscn")
 		await _frames(4)

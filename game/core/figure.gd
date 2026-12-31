@@ -37,6 +37,11 @@ func _part(mesh: Mesh, color: Color, spot: Vector3) -> void:
 	_pose.add_child(piece)
 
 
+## Where its head is in the world, however it stands or lies.
+func head() -> Vector3:
+	return _pose.to_global(Vector3(0, 1.6, 0))
+
+
 func play(called: String) -> void:
 	animation = called
 	if called == "idle":

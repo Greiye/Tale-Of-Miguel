@@ -7,16 +7,7 @@ var scene : AtmosScene
 func _ready() -> void:
 	if Course.last_open == "":
 		Course.last_open = "atmos"
-	var sun := DirectionalLight3D.new()
-	sun.rotation_degrees = Vector3(-52, 34, 0)
-	# The browser's renderer adds a light with shadows on top of colours that are already encoded, which washes them out.
-	sun.light_energy = 0.12 if RenderingServer.get_current_rendering_method() == "gl_compatibility" else 0.85
-	sun.shadow_enabled = true
-	sun.shadow_opacity = 0.6
-	sun.directional_shadow_max_distance = 60.0
-	if Browser.here():
-		sun.directional_shadow_mode = DirectionalLight3D.SHADOW_ORTHOGONAL
-	add_child(sun)
+	add_child(StageSun.new())
 	var kind := Course.take_asked()
 	scene = AtmosScene.new()
 	scene.is_trial = true
