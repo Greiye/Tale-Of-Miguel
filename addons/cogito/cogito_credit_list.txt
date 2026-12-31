@@ -1,0 +1,36 @@
+[b]Credits[/b]
+Your credits go here.
+
+made with
+[b]COGITO[/b]
+
+[b]COGITO TEAM[/b]
+Phazorknight
+AC-Arcana
+pcbeard
+FailSpy
+mrezai
+kk1201
+aronand
+PeterD23
+niefia
+OverCastInteractive
+HourOfOblivion
+BrodyB
+
+[b]ADD-ONS[/b]
+Dialogue Manager and Input Helper by Nathan Hoad
+Quick Audio by Bryce Dixon
+Godot State Charts by Jan Thomä
+
+[b]ASSETS[/b]
+Kenney
+Philip Drobar
+Quaternius (village, props, people, faces, animations)
+HenKonen
+xmike80x
+SpliceSound
+Bertsz
+Laughingfish78
+Ekrcoaster
+Montserrat font by The Montserrat Project Authors

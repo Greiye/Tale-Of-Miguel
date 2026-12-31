@@ -1,0 +1,22 @@
+{
+	"name": "delay",
+	"title": "Lining up speakers",
+	"page": [
+		{
+			"text": "Every speaker should reach the listening position at the same moment. When one stands nearer, it gets a delay."
+		},
+		{
+			"heading": "The sum",
+			"text": "Delay in ms = difference in metres ÷ 343 × 1000. Sound needs about 2.9 ms for each metre. At 48 kHz, one millisecond is 48 samples."
+		},
+		{
+			"heading": "The usual mistake",
+			"text": "Using a speaker's whole distance. Only the difference counts, because the rest of the way is the same for both.",
+			"turn": true
+		},
+		{
+			"heading": "In a real room",
+			"text": "The speakers are matched in level too, with pink noise and a meter at the listening position."
+		}
+	]
+}

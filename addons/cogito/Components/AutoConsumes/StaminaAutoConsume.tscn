@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://txkg0abvpsj7"]
+
+[ext_resource type="Script" uid="uid://btf6qstj2uvk0" path="res://addons/cogito/Components/AutoConsumes/stamina_auto_consume.gd" id="1_qqsek"]
+[ext_resource type="Script" uid="uid://dr5kneob1wta8" path="res://addons/cogito/InventoryPD/CustomResources/ConsumableItemPD.gd" id="2_vxhhi"]
+
+[node name="StaminaAutoConsume" type="Node" unique_id=2123980271]
+script = ExtResource("1_qqsek")
+consume_if_increases_max = true
+consumables = Array[ExtResource("2_vxhhi")]([])

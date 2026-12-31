@@ -1,0 +1,22 @@
+{
+	"name": "limits",
+	"title": "Loudness and true peak",
+	"page": [
+		{
+			"text": "Integrated loudness is how loud the whole piece is, in LKFS. True peak is the highest point the wave reaches between samples too, in dBTP."
+		},
+		{
+			"heading": "The limits",
+			"text": "For Dolby Atmos music, Apple Music asks for at most −18 LKFS and at most −1 dBTP. Other services and film or TV have limits of their own, so check the delivery specification each time."
+		},
+		{
+			"heading": "One cut for both",
+			"text": "Turning the whole mix down by 1 dB lowers both readings by 1 dB. Work out how far each is over its limit. The larger number is the cut.",
+			"turn": true
+		},
+		{
+			"heading": "When only the peak is over",
+			"text": "In a real mix, a limiter on the peaks may be better than turning everything down. The gate in the game only knows the volume control."
+		}
+	]
+}

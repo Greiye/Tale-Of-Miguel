@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/tests/atmos_pictures.gd" id="1"]
+
+[node name="AtmosPictures" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,22 @@
+{
+	"name": "directions",
+	"title": "Where a sound comes from",
+	"page": [
+		{
+			"text": "A direction has two angles. Azimuth goes around you: 0° is straight ahead, 90° is to one side and 180° is behind. Elevation goes up: 0° is ear height and 90° is straight above."
+		},
+		{
+			"heading": "Left or right",
+			"text": "The nearer ear hears it earlier and louder. This is the easy part."
+		},
+		{
+			"heading": "Front, back and above",
+			"text": "Here both ears hear the same, so only the tone helps. The outer ear changes the high end with the angle. Sounds with little high end are hard to place.",
+			"turn": true
+		},
+		{
+			"heading": "On headphones",
+			"text": "Headphones imitate this with responses measured at somebody's ears. Yours are different, so mixing up front and back is common. These sounds use one measured pair of ears, not Dolby's own renderer."
+		}
+	]
+}

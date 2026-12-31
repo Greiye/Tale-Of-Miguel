@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CogitoSettings" format=3 uid="uid://ds73ojp51jrk0"]
+
+[ext_resource type="Script" uid="uid://o06hnwjtbmie" path="res://addons/cogito/cogito_settings.gd" id="1_usejk"]
+[ext_resource type="PackedScene" uid="uid://dq6tvhqcy2aps" path="res://addons/cogito/EasyMenus/Scenes/main_menu.tscn" id="1_vakxm"]
+[ext_resource type="AudioStream" uid="uid://bb4msh10jgao0" path="res://addons/cogito/Assets/Audio/Phazorknight/Cogito_QuestComplete.wav" id="6_xjj5t"]
+[ext_resource type="AudioStream" uid="uid://dqfkx2gild50x" path="res://addons/cogito/Assets/Audio/Phazorknight/Cogito_QuestFailed.wav" id="7_1nfea"]
+[ext_resource type="Shader" uid="uid://ce3y1mja7h4b" path="res://addons/cogito/Assets/Shader/water.gdshader" id="7_5yjfe"]
+[ext_resource type="AudioStream" uid="uid://bb17d2na61tbv" path="res://addons/cogito/Assets/Audio/Phazorknight/Cogito_QuestStart.wav" id="8_6hdsx"]
+[ext_resource type="Shader" uid="uid://bqurxcbvm4a7a" path="res://addons/cogito/Assets/Shader/water_and_under.gdshader" id="8_e2ufo"]
+[ext_resource type="Shader" uid="uid://wn6mnfchf1w7" path="res://addons/cogito/Assets/Shader/BlurShader.tres" id="9_3nj4g"]
+
+[resource]
+script = ExtResource("1_usejk")
+main_menu_scene = ExtResource("1_vakxm")
+quest_start_sound = ExtResource("8_6hdsx")
+quest_complete_sound = ExtResource("6_xjj5t")
+quest_failed_sound = ExtResource("7_1nfea")
+default_transition_duration = 0.4
+loading_screen_scene_path = "res://addons/cogito/SceneManagement/LoadingScene.tscn"
+shaders_to_preload = Array[Shader]([ExtResource("9_3nj4g"), ExtResource("8_e2ufo"), ExtResource("7_5yjfe")])
