@@ -47,6 +47,11 @@ To add an encounter or a course, see [docs/adding-a-course.md](docs/adding-a-cou
 
 `atmos_test` works 1,500 problems of each kind out again another way, measures the clips, and plays every encounter. `-- --lines` prints samples.
 `story_test` goes through every line and answer of the story, and plays it with saving, leaving and skipping. `story_pictures` takes a picture of each set.
-`build_web.cmd` builds the browser version. It hasn't been tried for this game yet.
+
+## In a browser
+
+https://greiye.github.io/Tale-Of-Miguel/ is built and published by `.github/workflows/pages.yml` after every push to `main`. The repository needs
+Settings > Pages > Source: GitHub Actions, once. `tools/web/build_web.sh` makes the same build on Linux without a window, `build_web.cmd` on Windows.
+Progress is kept in the browser. On a phone, hold it sideways.
 
 Credits and licences are in `THIRD_PARTY.md`.

@@ -52,7 +52,7 @@ func set_up(called: String) -> void:
 	var here : Dictionary = SETS[SAME.get(called, called)]
 	camera.environment.background_color = AIR.get(called, here.air)
 	camera.environment.ambient_light_color = AIR.get(called, here.air).lerp(Color.WHITE, 0.6)
-	camera.fov = 32.0
+	_fit()
 	camera.position = Vector3(0, 2.15, 9.2)
 	camera.rotation_degrees = Vector3(-9.0, 0, 0)
 	if here.has("wall"):
@@ -81,6 +81,14 @@ func set_up(called: String) -> void:
 		people.Beto.lean(1.0)
 
 
+## In a window that is narrower than it was made for, such as a phone held upright, everybody still has to be in the picture.
+func _fit() -> void:
+	var screen := get_viewport().get_visible_rect().size
+	var narrow := screen.x / screen.y < 16.0 / 9.0
+	camera.keep_aspect = Camera3D.KEEP_WIDTH if narrow else Camera3D.KEEP_HEIGHT
+	camera.fov = 54.0 if narrow else 32.0
+
+
 ## A Figure looks along -Z, away from the camera.
 func _stand(who: Figure, where: Vector3, faces: float) -> void:
 	who.position = where
@@ -102,6 +110,7 @@ func speaks(who: String) -> void:
 
 ## The one who speaks nods a little at first, so that it's clear who it is.
 func _process(delta: float) -> void:
+	_fit()
 	_since += delta
 	if speaking:
 		people[speaking].position.y = people[speaking].get_meta("height", 0.0) + absf(sin(_since * 9.0)) * 0.05 * maxf(1.0 - _since, 0.0)

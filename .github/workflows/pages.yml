@@ -1,0 +1,58 @@
+# Builds the browser version without a window and publishes it on GitHub Pages, after every push to main.
+# Needs Settings > Pages > Source: GitHub Actions, once.
+name: Publish the game
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["docs/**", "*.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  RELEASE: https://github.com/godotengine/godot/releases/download/4.8-stable
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Keep Godot between builds
+        id: kept
+        uses: actions/cache@v6
+        with:
+          path: ~/godot
+          key: godot-4.8-stable-web-1
+      - name: Get Godot and its web template
+        if: steps.kept.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/godot get && cd get
+          for file in Godot_v4.8-stable_linux.x86_64.zip Godot_v4.8-stable_export_templates.tpz; do
+            curl -fsSL --retry 3 -O "$RELEASE/$file"
+          done
+          curl -fsSL --retry 3 "$RELEASE/SHA512-SUMS.txt" | grep -E ' (Godot_v4.8-stable_linux.x86_64.zip|Godot_v4.8-stable_export_templates.tpz)$' | sha512sum --check --strict
+          unzip -q Godot_v4.8-stable_linux.x86_64.zip && mv Godot_v4.8-stable_linux.x86_64 ~/godot/godot
+          unzip -qj Godot_v4.8-stable_export_templates.tpz templates/web_nothreads_release.zip templates/version.txt -d ~/godot
+          cd .. && rm -rf get
+      - name: Build
+        run: |
+          templates=~/.local/share/godot/export_templates/4.8.stable
+          mkdir -p "$templates" && cp ~/godot/web_nothreads_release.zip ~/godot/version.txt "$templates/"
+          GODOT=~/godot/godot tools/web/build_web.sh
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build/web
+      - id: pages
+        uses: actions/deploy-pages@v5
