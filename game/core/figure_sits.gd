@@ -5,7 +5,8 @@ extends SkeletonModifier3D
 const ARM := -0.42
 const ELBOW := -0.75
 
-var straight := false ## lying down: the legs in line with the body
+var straight := false ## lying down: the legs in one line, this way
+var way := Vector3.DOWN
 
 
 func _process_modification_with_delta(_delta: float) -> void:
@@ -37,10 +38,10 @@ func _straighten(bones: Skeleton3D, side: String) -> void:
 	bones.set_bone_global_pose(foot, bones.get_bone_global_pose(lower) * sole)
 
 
-## Turns a bone so that its end is straight below it.
+## Turns a bone so that it points the way the legs lie.
 func _hang(bones: Skeleton3D, bone: int, end: Vector3) -> void:
 	var was := bones.get_bone_global_pose(bone)
-	bones.set_bone_global_pose(bone, Transform3D(Basis(Quaternion((end - was.origin).normalized(), Vector3.DOWN)) * was.basis, was.origin))
+	bones.set_bone_global_pose(bone, Transform3D(Basis(Quaternion((end - was.origin).normalized(), way)) * was.basis, was.origin))
 
 
 func _turn(bones: Skeleton3D, bone: int, angle: float) -> void:

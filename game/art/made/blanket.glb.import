@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dwvyhb5u0338v"
-path="res://.godot/imported/waiting.glb-c1e266be9068a7946dcf6f2c865d8b03.scn"
+uid="uid://bs1y5uphwvw75"
+path="res://.godot/imported/blanket.glb-3d02971333b7682a8d52e8d64b495769.scn"
 
 [deps]
 
-source_file="res://game/art/made/waiting.glb"
-dest_files=["res://.godot/imported/waiting.glb-c1e266be9068a7946dcf6f2c865d8b03.scn"]
+source_file="res://game/art/made/blanket.glb"
+dest_files=["res://.godot/imported/blanket.glb-3d02971333b7682a8d52e8d64b495769.scn"]
 
 [params]
 

@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://deaffefgy6wg3"
-path="res://.godot/imported/cement.glb-f46f8dc085854eb4b17d02a87c5b3368.scn"
+uid="uid://dh74gjk5ltuow"
+path="res://.godot/imported/cementbag.glb-d40ea345b30753d63fbe30aa63a6b409.scn"
 
 [deps]
 
-source_file="res://game/art/made/cement.glb"
-dest_files=["res://.godot/imported/cement.glb-f46f8dc085854eb4b17d02a87c5b3368.scn"]
+source_file="res://game/art/free/cementbag.glb"
+dest_files=["res://.godot/imported/cementbag.glb-d40ea345b30753d63fbe30aa63a6b409.scn"]
 
 [params]
 

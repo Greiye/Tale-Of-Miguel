@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dcrp8utc8y0gj"
-path="res://.godot/imported/monitor.glb-477b930d9dfa208b5d4f7f21007a28e5.scn"
+uid="uid://dkvincofhc8ro"
+path="res://.godot/imported/scaffold.glb-3d6cd0faf7a3ef38f9037e8e246e14cb.scn"
 
 [deps]
 
-source_file="res://game/art/made/monitor.glb"
-dest_files=["res://.godot/imported/monitor.glb-477b930d9dfa208b5d4f7f21007a28e5.scn"]
+source_file="res://game/art/free/scaffold.glb"
+dest_files=["res://.godot/imported/scaffold.glb-3d6cd0faf7a3ef38f9037e8e246e14cb.scn"]
 
 [params]
 

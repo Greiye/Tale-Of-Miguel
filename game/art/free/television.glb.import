@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://c0khoy352ilc2"
-path="res://.godot/imported/bed.glb-d4fcfebeafd9da125e7441db6a224fea.scn"
+uid="uid://bxpeqoviewaci"
+path="res://.godot/imported/television.glb-3df467e8f4e04a3317bbef959fc5f5cd.scn"
 
 [deps]
 
-source_file="res://game/art/made/bed.glb"
-dest_files=["res://.godot/imported/bed.glb-d4fcfebeafd9da125e7441db6a224fea.scn"]
+source_file="res://game/art/free/television.glb"
+dest_files=["res://.godot/imported/television.glb-3df467e8f4e04a3317bbef959fc5f5cd.scn"]
 
 [params]
 

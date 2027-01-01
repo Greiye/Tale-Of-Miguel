@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b4c7623jix8rc"
-path="res://.godot/imported/scaffold.glb-41534e73a67d1ef4200760baddafcc68.scn"
+uid="uid://dp8aqnugt8kpq"
+path="res://.godot/imported/mixer.glb-c6e3026594bc6afcb5ebaf7e77595a72.scn"
 
 [deps]
 
-source_file="res://game/art/made/scaffold.glb"
-dest_files=["res://.godot/imported/scaffold.glb-41534e73a67d1ef4200760baddafcc68.scn"]
+source_file="res://game/art/free/mixer.glb"
+dest_files=["res://.godot/imported/mixer.glb-c6e3026594bc6afcb5ebaf7e77595a72.scn"]
 
 [params]
 

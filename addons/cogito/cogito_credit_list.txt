@@ -27,6 +27,8 @@ Godot State Charts by Jan Thomä
 Kenney
 Philip Drobar
 Quaternius (people, furniture, building site)
+Horrd (studio, hospital, scaffold)
+Poly Haven (television, cement)
 HenKonen
 xmike80x
 SpliceSound

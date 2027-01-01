@@ -90,11 +90,13 @@ func sit(seat: float) -> void:
 	_pose.position.y = seat - _bones.to_global(_bones.get_bone_global_rest(_bones.find_bone("UpperLeg.L")).origin).y + _bones.global_position.y + 0.09
 
 
-## In a bed: on its back, with its feet where it stood.
-func lie() -> void:
+## In a bed: on its back, with its feet where it stood. "back" is how far the head end of the bed is raised, in radians.
+func lie(back: float = 0.0) -> void:
 	_lies = true
 	var legs := FigureSits.new()
 	legs.straight = true
+	legs.way = Vector3.DOWN.rotated(Vector3.RIGHT, -back)
 	_bones.add_child(legs)
-	_pose.rotation.x = PI / 2.0
-	_pose.position.y = 0.12
+	var hip := Vector3(0, _bones.to_global(_bones.get_bone_global_rest(_bones.find_bone("UpperLeg.L")).origin).y - _pose.global_position.y, 0)
+	_pose.rotation.x = PI / 2.0 - back
+	_pose.position = hip.rotated(Vector3.RIGHT, PI / 2.0) - hip.rotated(Vector3.RIGHT, PI / 2.0 - back) + Vector3(0, 0.12, 0)

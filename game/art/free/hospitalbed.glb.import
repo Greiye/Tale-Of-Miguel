@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b8lqpist1akg0"
-path="res://.godot/imported/tv.glb-753aa3f62c67eb05765eadf902385b5c.scn"
+uid="uid://18wb221ffedy"
+path="res://.godot/imported/hospitalbed.glb-9c950f182654ee51e85b9db9e4da80e1.scn"
 
 [deps]
 
-source_file="res://game/art/made/tv.glb"
-dest_files=["res://.godot/imported/tv.glb-753aa3f62c67eb05765eadf902385b5c.scn"]
+source_file="res://game/art/free/hospitalbed.glb"
+dest_files=["res://.godot/imported/hospitalbed.glb-9c950f182654ee51e85b9db9e4da80e1.scn"]
 
 [params]
 
