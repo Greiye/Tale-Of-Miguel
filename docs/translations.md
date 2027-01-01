@@ -9,3 +9,5 @@ and so does the choice in the options.
 - `game/tests/spanish_test.tscn` fails when a text stays in English or sticks out of the window.
 
 After a change to an English text, change its key in `es.json` too, or its line in `chapter_1.es.txt`.
+
+The Spanish is Mexican Spanish with "tú".

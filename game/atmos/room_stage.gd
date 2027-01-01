@@ -1,6 +1,6 @@
 class_name RoomStage
 extends ApproachStage
-## The empty floor that all encounters of this course stand on, built from plain shapes only.
+## The floor that all encounters of this course stand on, and what they share.
 
 const THREAT := Color("b5473a")
 const CALM := Color("4f9a6b")

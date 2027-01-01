@@ -1,41 +1,40 @@
 class_name StoryStage
 extends EncounterStage
-## The sets of the story, from the same plain shapes as the encounters. Swap a Figure or a box for real art later: the
-## dialogue only knows people by name.
+## The sets of the story. The dialogue only knows people by name; what they look like stands in Cast.
 
-const PEOPLE := {
-	"Miguel": Color("4d6f94"), "Elena": Color("8d5a86"), "Rubén": Color("6c7350"), "Lucía": Color("d3a63c"),
-	"Beto": Color("d9702b"), "Carmen": Color("b8566a"), "Okafor": Color("2f7f7a"),
-}
-const WOOD := Color("7a6251")
-const DARK := Color("39424f")
-const PALE := Color("c3cbd4")
-const CLOTH := Color("8b93a8")
+const TILES := Color("8f8a80")
+const BOARDS := Color("6b5442")
+## The packs of furniture were made at different sizes. This brings the one for the home to metres.
+const HOME := 0.56
 
-## For each scene: "air", the light of the hour; "wall", or none outdoors; "people": name, where, the way they face in degrees
-## (0 looks at the camera), and how low they sit; "things": size, where, colour; "lamp": where one hangs.
+## For each scene: "air", the light of the hour; "wall" and "floor", or none outdoors; "people": name, where, the way they face in
+## degrees (0 looks at the camera), and how high the seat is for who sits; "props": model, where, turn, size; "things": plain boxes
+## with a size, a place and a colour; "lamp": where one hangs.
 const SETS := {
-	"kitchen": { "air": Color("39435a"), "wall": Color("6f7a8c"), "lamp": Vector3(0.2, 2.5, 0.4),
-		"people": [["Miguel", Vector3(-1.5, 0, 0.7), 60, 0.0], ["Elena", Vector3(1.0, 0, 0.9), -50, 0.0], ["Rubén", Vector3(2.5, 0, 0.0), -20, 0.45], ["Lucía", Vector3(0.0, -0.15, -0.6), 0, 0.3]],
-		"things": [[Vector3(1.5, 0.75, 0.8), Vector3(-0.1, 0.37, 0.2), WOOD], [Vector3(0.7, 0.45, 0.6), Vector3(2.5, 0.2, -0.1), CLOTH], [Vector3(0.7, 1.1, 0.12), Vector3(2.5, 0.55, -0.45), CLOTH],
-			[Vector3(0.9, 1.9, 0.7), Vector3(-3.0, 0.95, -1.1), PALE], [Vector3(1.7, 0.9, 0.6), Vector3(-1.6, 0.45, -1.1), DARK], [Vector3(0.3, 0.01, 0.2), Vector3(-0.3, 0.76, 0.4), Color("ffffff")]] },
-	"site": { "air": Color("c8b89a"),
-		"people": [["Miguel", Vector3(-1.0, 0, 0.6), 50, 0.0], ["Beto", Vector3(0.9, 0, 0.4), -35, 0.35]],
-		"things": [[Vector3(1.6, 0.4, 0.7), Vector3(1.0, 0.2, 0.3), WOOD], [Vector3(2.6, 0.12, 0.5), Vector3(-2.8, 0.06, -0.6), WOOD], [Vector3(2.6, 0.12, 0.5), Vector3(-2.7, 0.19, -0.5), WOOD], [Vector3(2.4, 0.12, 0.5), Vector3(-2.8, 0.31, -0.6), WOOD],
-			[Vector3(0.16, 4.2, 0.16), Vector3(-1.8, 2.1, -2.4), DARK], [Vector3(0.16, 4.2, 0.16), Vector3(0.6, 2.1, -2.4), DARK], [Vector3(0.16, 4.2, 0.16), Vector3(3.0, 2.1, -2.4), DARK], [Vector3(5.2, 0.14, 0.6), Vector3(0.6, 2.2, -2.4), WOOD]] },
-	"studio": { "air": Color("232a38"), "wall": Color("414b5e"), "lamp": Vector3(0.6, 2.4, 0.6),
-		"people": [["Miguel", Vector3(-1.2, 0, 0.6), 55, 0.0], ["Okafor", Vector3(1.3, 0, 0.3), -40, 0.35]],
-		"things": [[Vector3(2.6, 0.8, 0.7), Vector3(0.2, 0.4, -0.8), DARK], [Vector3(0.9, 0.55, 0.06), Vector3(0.2, 1.15, -0.9), Color("7fb4dc")], [Vector3(0.45, 0.7, 0.4), Vector3(-1.9, 1.5, -1.0), DARK], [Vector3(0.45, 0.7, 0.4), Vector3(2.4, 1.5, -1.0), DARK],
-			[Vector3(0.08, 1.2, 0.08), Vector3(-1.9, 0.6, -1.0), DARK], [Vector3(0.08, 1.2, 0.08), Vector3(2.4, 0.6, -1.0), DARK], [Vector3(0.6, 0.45, 0.6), Vector3(1.3, 0.2, 0.2), CLOTH]] },
-	"house": { "air": Color("6b5442"), "wall": Color("a08871"), "lamp": Vector3(0.0, 2.3, 0.6),
-		"people": [["Miguel", Vector3(-1.7, 0, 0.9), 60, 0.0], ["Beto", Vector3(0.9, 0, 0.5), -30, 0.4], ["Carmen", Vector3(-0.3, 0, -0.3), 5, 0.0]],
-		"extras": [[Vector3(-2.7, 0, -0.5), 40], [Vector3(2.4, 0, -0.4), -60], [Vector3(1.6, 0, -0.9), 10], [Vector3(-1.4, -0.35, -0.8), 30], [Vector3(3.0, 0, 0.5), -80]],
-		"things": [[Vector3(0.9, 0.45, 0.8), Vector3(0.9, 0.2, 0.4), Color("9a4b3c")], [Vector3(0.9, 1.2, 0.16), Vector3(0.9, 0.6, -0.05), Color("9a4b3c")], [Vector3(1.8, 0.45, 0.7), Vector3(-3.1, 0.22, 0.6), CLOTH], [Vector3(1.8, 0.45, 0.7), Vector3(-3.1, 1.2, 0.0), CLOTH],
-			[Vector3(1.0, 0.7, 0.6), Vector3(-0.6, 0.35, 0.5), WOOD], [Vector3(1.1, 0.08, 0.3), Vector3(1.2, 1.75, -1.25), WOOD], [Vector3(0.12, 0.22, 0.12), Vector3(1.0, 1.9, -1.2), Color("e08a2c")], [Vector3(0.9, 0.6, 0.1), Vector3(-1.9, 1.7, -1.25), Color("9cc3e6")]] },
-	"hospital": { "air": Color("aebfc4"), "wall": Color("d5dde0"),
-		"people": [["Miguel", Vector3(-1.2, 0, 0.7), 55, 0.0], ["Carmen", Vector3(-2.4, 0, -0.1), 50, 0.4], ["Beto", Vector3(0.75, 1.0, -0.2), 0, 0.0]],
-		"things": [[Vector3(2.4, 0.5, 1.0), Vector3(1.5, 0.45, -0.2), Color("ffffff")], [Vector3(0.1, 1.2, 1.0), Vector3(2.75, 0.7, -0.2), PALE], [Vector3(0.6, 0.45, 0.6), Vector3(-2.4, 0.2, -0.2), DARK], [Vector3(0.6, 0.45, 0.6), Vector3(-3.1, 0.2, -0.2), DARK],
-			[Vector3(0.05, 1.9, 0.05), Vector3(0.1, 0.95, -0.9), DARK], [Vector3(0.24, 0.34, 0.1), Vector3(0.1, 1.85, -0.85), Color("cfe8f5")]] },
+	"kitchen": { "air": Color("39435a"), "wall": Color("7d8a86"), "floor": TILES, "lamp": Vector3(0.2, 2.5, 0.6),
+		"people": [["Miguel", Vector3(-1.75, 0, 0.9), 60, 0.0], ["Elena", Vector3(1.25, 0, 0.9), -50, 0.0], ["Rubén", Vector3(2.75, 0, 0.05), -25, 0.46], ["Lucía", Vector3(-0.15, 0, -0.45), 0, 0.5]],
+		"props": [["props/kitchen_fridge", Vector3(-3.5, 0, -1.1), 0, HOME], ["props/kitchen_2drawers", Vector3(-2.82, 0, -1.15), 0, HOME], ["props/kitchen_sink", Vector3(-2.25, 0, -1.15), 0, HOME], ["props/kitchen_2drawers", Vector3(-1.68, 0, -1.15), 0, HOME], ["props/kitchen_oven", Vector3(-1.11, 0, -1.15), 0, HOME],
+			["props/kitchen_cabinet1", Vector3(-2.82, 1.5, -1.25), 0, HOME], ["props/kitchen_cabinet2", Vector3(-1.68, 1.5, -1.25), 0, HOME], ["props/window_large1", Vector3(0.5, 1.15, -1.48), 0, 0.75],
+			["props/table_roundsmall", Vector3(-0.15, 0, 0.3), 0, 0.64], ["props/chair_1", Vector3(-0.15, 0, -0.5), 0, 0.55], ["props/couch_small2", Vector3(2.75, 0, -0.15), -25, 0.5], ["props/door_1", Vector3(3.9, 0, -1.45), 0, 0.52],
+			["made/letter", Vector3(-0.3, 0.74, 0.55), 20, 1.0], ["props/light_ceiling1", Vector3(0.2, 2.55, 0.4), 0, 0.8], ["props/trashcan_small1", Vector3(1.6, 0, -1.2), 0, 0.8]] },
+	"site": { "air": Color("c8b89a"), "floor": Color("a08d6e"),
+		"people": [["Miguel", Vector3(-1.0, 0, 0.6), 50, 0.0], ["Beto at work", Vector3(1.0, 0, 0.45), -35, 0.44]],
+		"props": [["made/scaffold", Vector3(0.9, 0, -2.6), 0, 1.0], ["made/planks", Vector3(-2.9, 0, -0.5), 12, 1.0], ["made/planks", Vector3(-2.85, 0.14, -0.5), 9, 1.0], ["made/cement", Vector3(2.9, 0, -0.5), -20, 1.0],
+			["props/pallet", Vector3(3.0, 0, -1.9), 0, 0.5], ["props/trafficcone_1", Vector3(-1.9, 0, -1.3), 0, 0.8], ["props/trafficcone_1", Vector3(3.9, 0, 0.6), 0, 0.8], ["props/container_red", Vector3(-5.2, 0, -7.0), 75, 0.7], ["props/vehicle_pickup", Vector3(5.2, 0, -6.5), -60, 0.8], ["props/pipes", Vector3(-3.9, 0, -2.3), 0, 0.5]],
+		"things": [[Vector3(1.3, 0.44, 0.5), Vector3(1.05, 0.22, 0.3), Color("9a948a")], [Vector3(30, 5.0, 0.3), Vector3(0, 2.5, -12), Color("b0a593")], [Vector3(30, 0.4, 0.5), Vector3(0, 5.1, -12), Color("918878")], [Vector3(1.6, 1.9, 0.1), Vector3(-3.0, 2.3, -11.8), Color("6f6a60")], [Vector3(1.6, 1.9, 0.1), Vector3(0.6, 2.3, -11.8), Color("6f6a60")], [Vector3(1.6, 1.9, 0.1), Vector3(4.2, 2.3, -11.8), Color("6f6a60")]] },
+	"studio": { "air": Color("232a38"), "wall": Color("414b5e"), "floor": Color("4a3f3a"), "lamp": Vector3(0.6, 2.4, 0.6),
+		"people": [["Miguel", Vector3(-1.3, 0, 0.6), 55, 0.0], ["Okafor", Vector3(1.45, 0, 0.35), -40, 0.5]],
+		"props": [["props/desk", Vector3(0.2, 0, -0.8), 0, 1.0], ["made/screen", Vector3(0.2, 0.76, -1.0), 0, 0.9], ["made/console", Vector3(0.2, 0.76, -0.62), 0, 0.9], ["made/speaker", Vector3(-2.0, 1.1, -0.95), 25, 0.95], ["made/speaker", Vector3(1.95, 1.1, -0.95), -25, 0.95],
+			["props/officechair", Vector3(1.45, 0, 0.25), -40, 1.0], ["made/panel", Vector3(-3.1, 1.2, -1.42), 0, 0.85], ["made/panel", Vector3(0.2, 1.55, -1.45), 0, 0.85], ["made/panel", Vector3(3.3, 1.2, -1.42), 0, 0.85], ["props/houseplant_3", Vector3(3.3, 0, -1.0), 0, 1.1], ["made/mic", Vector3(-3.7, 0, -0.5), 0, 1.0]],
+		"things": [[Vector3(0.1, 1.1, 0.1), Vector3(-2.0, 0.55, -0.98), Color("22262d")], [Vector3(0.1, 1.1, 0.1), Vector3(1.95, 0.55, -0.98), Color("22262d")], [Vector3(0.45, 0.04, 0.4), Vector3(-2.0, 0.02, -0.98), Color("22262d")], [Vector3(0.45, 0.04, 0.4), Vector3(1.95, 0.02, -0.98), Color("22262d")]] },
+	"house": { "air": Color("6b5442"), "wall": Color("b39a7c"), "floor": BOARDS, "lamp": Vector3(0.0, 2.3, 0.6),
+		"people": [["Miguel", Vector3(-1.75, 0, 0.95), 60, 0.0], ["Beto", Vector3(0.95, 0, 0.5), -25, 0.46], ["Carmen", Vector3(-0.25, 0, -0.4), 5, 0.0]],
+		"extras": [["cousin 1", Vector3(-2.35, 0, 0.1), 40], ["cousin 2", Vector3(2.5, 0, -0.5), -60], ["cousin 3", Vector3(1.75, 0, -1.0), 10], ["cousin 4", Vector3(-1.2, 0, -0.6), 30], ["cousin 5", Vector3(3.2, 0, 0.45), -80]],
+		"props": [["props/bed_bunk", Vector3(-3.6, 0, -0.55), 90, 0.55], ["props/couch_small2", Vector3(0.95, 0, 0.3), -25, 0.5], ["props/table_roundsmall", Vector3(-0.6, 0, 0.55), 0, 0.55], ["props/shelf_small1", Vector3(1.0, 1.62, -1.36), 0, 0.6], ["made/pills", Vector3(0.85, 1.94, -1.3), 0, 1.5],
+			["props/drawer_4", Vector3(-1.75, 0, -1.2), 0, 0.5], ["made/tv", Vector3(-1.75, 1.05, -1.25), 0, 0.9], ["props/window_large1", Vector3(2.6, 1.15, -1.48), 0, 0.75], ["props/carpet_1", Vector3(-0.2, 0.02, 0.7), 90, 0.9], ["props/light_ceiling1", Vector3(0, 2.35, 0.3), 0, 0.8]] },
+	"hospital": { "air": Color("aebfc4"), "wall": Color("d5dde0"), "floor": Color("a9b8ba"),
+		"people": [["Miguel", Vector3(-1.1, 0, 0.75), 55, 0.0], ["Carmen", Vector3(-2.45, 0, -0.1), 45, 0.47], ["Beto in bed", Vector3(0.7, 0.7, -0.2), -90, 0.0]],
+		"props": [["made/bed", Vector3(1.6, 0, -0.2), 0, 1.0], ["made/waiting", Vector3(-3.0, 0, -0.35), 20, 1.0], ["made/drip", Vector3(2.75, 0, -0.95), 0, 1.0], ["made/monitor", Vector3(0.35, 0, -1.0), 10, 1.0], ["props/window_large1", Vector3(-1.5, 1.15, -1.48), 0, 0.75], ["props/curtains_double", Vector3(3.9, 0.2, -1.3), 0, 0.55]] },
 }
 ## Scenes that happen in the same place as another one.
 const SAME := { "first_night": "studio", "room": "studio", "call": "studio", "table": "kitchen" }
@@ -57,7 +56,11 @@ func set_up(called: String) -> void:
 	camera.rotation_degrees = Vector3(-9.0, 0, 0)
 	if here.has("wall"):
 		_shape(_box(Vector3(24, 6, 0.2)), here.wall, Vector3(0, 3, -1.6))
-	for thing in here.things:
+		_shape(_box(Vector3(24, 0.12, 0.04)), here.wall.darkened(0.35), Vector3(0, 0.06, -1.48))
+	_shape(_plane(Vector2(60, 60)), here.floor, Vector3(0, 0.014, 0))
+	for each in here.props:
+		prop(each[0], each[1], each[2], each[3])
+	for thing in here.get("things", []):
 		_shape(_box(thing[0]), thing[2], thing[1])
 	if here.has("lamp"):
 		var lamp := OmniLight3D.new()
@@ -66,19 +69,17 @@ func set_up(called: String) -> void:
 		lamp.light_energy = 0.5 if RenderingServer.get_current_rendering_method() == "gl_compatibility" else 1.4
 		lamp.omni_range = 7.0
 		add_child(lamp)
+	hero.hide()
+	grid.hide()
 	for each in here.people:
-		var who := hero if each[0] == "Miguel" else Figure.make(PEOPLE[each[0]])
-		if who != hero:
-			add_child(who)
-		_stand(who, each[1] - Vector3(0, each[3], 0), each[2])
-		people[each[0]] = who
+		var who := _stand(each[0], each[1], each[2])
+		if each[0].ends_with("in bed"):
+			who.lie()
+		elif each[3] > 0.0:
+			who.sit(each[3])
+		people[each[0].get_slice(" ", 0)] = who
 	for each in here.get("extras", []):
-		var who := Figure.make(Color("8d8378"))
-		add_child(who)
-		_stand(who, each[0], each[1])
-	if called == "hospital":
-		people.Beto.rotation_degrees = Vector3(0, 90, 0)
-		people.Beto.lean(1.0)
+		_stand(each[0], each[1], each[2])
 
 
 ## In a window that is narrower than it was made for, such as a phone held upright, everybody still has to be in the picture.
@@ -90,10 +91,13 @@ func _fit() -> void:
 
 
 ## A Figure looks along -Z, away from the camera.
-func _stand(who: Figure, where: Vector3, faces: float) -> void:
+func _stand(called: String, where: Vector3, faces: float) -> Figure:
+	var who := Figure.make(called)
+	add_child(who)
 	who.position = where
 	who.rotation_degrees.y = 180.0 + faces
 	who.set_meta("height", where.y)
+	return who
 
 
 func gone(who: String) -> void:

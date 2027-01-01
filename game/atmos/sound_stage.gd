@@ -10,17 +10,28 @@ const LANDS := 1.0
 
 var _circle : MeshInstance3D
 var _thing : MeshInstance3D
-var _shield : MeshInstance3D
+var _shield : Node3D
 
 
 func build(_p: Dictionary) -> void:
 	_circle = ring(THREAT, Vector3(0, 0.05, 0))
 	_thing = _shape(_ball(0.45, 16, 8), THREAT, Vector3.ZERO, set_pieces)
-	_shield = _shape(_box(Vector3(1.5, 1.5, 0.12)), Color("7fb4dc"), Vector3.ZERO, set_pieces)
+	_shield = Node3D.new()
+	set_pieces.add_child(_shield)
+	prop("made/panel", Vector3(0, -0.75, 0), 180.0, 1.0, _shield) # foam towards what comes
 	for each in problem.about.ways:
 		var at := HEART + AtmosMaker.way(each) * MARKS
-		_shape(_ball(0.13, 12, 6), METAL, at, set_pieces)
-		stick(Vector3(at.x, 0, at.z), at, 0.025, METAL)
+		# a monitor for each direction, looking at the head, on a stand or hung from above
+		var to := AtmosMaker.way(each)
+		var box := Node3D.new()
+		set_pieces.add_child(box)
+		box.position = at
+		box.basis = Basis.looking_at(to, Vector3.FORWARD if absf(to.y) > 0.9 else Vector3.UP)
+		prop("made/speaker", Vector3(0, -0.2, 0), 0.0, 0.62, box)
+		if to.y > 0.1:
+			stick(at + Vector3(0, 0.15, 0), at + Vector3(0, 9.0, 0), 0.02, METAL)
+		else:
+			stick(Vector3(at.x, 0, at.z), at - Vector3(0, 0.2, 0), 0.03, METAL)
 
 
 ## The ring closes in from all sides, so it doesn't tell where the thing is.

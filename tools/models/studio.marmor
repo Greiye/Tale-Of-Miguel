@@ -1,0 +1,15 @@
+# Made into game/art/made by build.py: everything before "__" is the file. Front is -y, up is z, metres.
+speaker__body = box(0.42, 0.36, 0.64) | move(0,0,0.32) | bevel(vertical, 0.03, segs=2) | mat("shell", color=(0.05,0.055,0.065), roughness=0.5)
+speaker__woofer = cyl(0.145, 0.03, segs=28, axis="y") | move(0,-0.185,0.22) | mat("ring", color=(0.28,0.3,0.33), metallic=0.6, roughness=0.35)
+speaker__cone = cone(0.125, 0.05, 0.03, segs=28) | rot(90,0,0) | move(0,-0.197,0.22) | mat("cone", color=(0.72,0.62,0.2), roughness=0.7)
+speaker__tweeter = cyl(0.06, 0.03, segs=20, axis="y") | move(0,-0.185,0.49) | mat("ring", color=(0.28,0.3,0.33), metallic=0.6, roughness=0.35)
+speaker__dome = sphere(0.03, segs=12) | move(0,-0.195,0.49) | mat("dome", color=(0.02,0.02,0.02), roughness=0.3)
+speaker__lamp = box(0.02, 0.01, 0.02) | move(0.15,-0.183,0.05) | mat("led", color=(0.2,0.9,1), emissive=(0.1,0.7,0.9))
+screen__panel = box(0.9, 0.04, 0.52) | move(0,0,0.42) | bevel(vertical, 0.01) | mat("shell", color=(0.05,0.055,0.065), roughness=0.5)
+screen__picture = box(0.85, 0.01, 0.46) | move(0,-0.022,0.43) | mat("glass", color=(0.06,0.1,0.16), emissive=(0.03,0.06,0.1))
+screen__tracks = [box(w, 0.008, 0.035) | move(-0.38+x+w/2, -0.029, 0.25+i*0.06) | mat("track"+c, color=k, emissive=k) for i,(x,w,c,k) in enumerate([(0.0,0.5,"a",(0.15,0.5,0.6)),(0.12,0.6,"b",(0.6,0.35,0.15)),(0.05,0.3,"c",(0.45,0.2,0.5)),(0.3,0.4,"a",(0.15,0.5,0.6)),(0.0,0.7,"d",(0.2,0.55,0.25)),(0.2,0.35,"b",(0.6,0.35,0.15))])]
+screen__foot = box(0.3, 0.18, 0.02) | move(0,0,0.01) | add(box(0.06,0.04,0.2), at=(0,0.02,0.1)) | mat("shell", color=(0.05,0.055,0.065), roughness=0.5)
+console__deck = box(1.1, 0.46, 0.07) | move(0,0,0.035) | bevel(vertical, 0.02) | mat("deck", color=(0.1,0.11,0.13), roughness=0.5)
+console__slots = [box(0.012, 0.2, 0.01) | move(-0.46+i*0.084, -0.1, 0.071) | mat("slot", color=(0.01,0.01,0.01)) for i in range(12)]
+console__caps = [box(0.034, 0.05, 0.03) | move(-0.46+i*0.084, -0.1+0.13*(rand(0,1,i)-0.5), 0.085) | mat("cap", color=(0.8,0.82,0.85)) for i in range(12)]
+console__knobs = [cyl(0.014, 0.03, segs=10) | move(-0.46+i*0.084, 0.07+j*0.055, 0.085) | mat("knob"+str, color=k) for i in range(12) for j,(str,k) in enumerate([("a",(0.15,0.5,0.7)),("b",(0.7,0.35,0.1)),("c",(0.5,0.5,0.52))])]

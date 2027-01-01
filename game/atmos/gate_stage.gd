@@ -1,6 +1,6 @@
 class_name GateStage
 extends RoomStage
-## Two columns, as tall as the loudness and the true peak of a master, roll towards a gate with one bar. Seen from the side, so
+## Two level meters, as tall as the loudness and the true peak of a master, roll towards a gate with one bar. Seen from the side, so
 ## heights can be compared. The bar stands for both limits.
 
 const BAR := 2.6 ## how high the bar hangs
@@ -10,8 +10,10 @@ const SHRINK := 0.9 ## seconds
 const GATE := 1.6
 const HERO := 4.6
 const SPEED := 6.0
+const STEP := 0.15 ## one light of a meter, half a decibel
+const STEPS := 36
 
-var _columns : Array[MeshInstance3D] = []
+var _columns : Array[Node3D] = []
 var _names : Array[Label3D] = []
 var _gate : Node3D
 
@@ -22,14 +24,21 @@ func build(_p: Dictionary) -> void:
 	_columns.clear()
 	_names.clear()
 	for i in 2:
-		_columns.append(_shape(_box(Vector3(1.3, 1.0, 1.3)), [Color("4d7fb0"), Color("8a63ad")][i], Vector3.ZERO, set_pieces))
+		var column := Node3D.new()
+		set_pieces.add_child(column)
+		_shape(_box(Vector3(1.4, 0.12, 1.4)), METAL, Vector3(0, 0.06, 0), column).name = "Foot"
+		for k in STEPS:
+			var light := _shape(_box(Vector3(1.3, STEP - 0.03, 1.3)), THREAT if k * STEP >= BAR - 0.001 else [Color("3f86c4"), Color("9a68c4")][i].lightened(k * 0.012), Vector3.ZERO, column)
+			light.set_meta("step", k)
+		_columns.append(column)
 		_names.append(sign_text(["Loudness", "True peak"][i], Vector3.ZERO, 0.34))
 	_gate = Node3D.new()
 	_gate.position = Vector3(GATE, 0, 0)
 	set_pieces.add_child(_gate)
-	for z in [-1.1, 1.1]:
-		_shape(_box(Vector3(0.22, BAR + 0.9, 0.22)), METAL, Vector3(0, (BAR + 0.9) / 2.0, z), _gate)
-	_shape(_box(Vector3(0.3, 0.9, 2.4)), METAL, Vector3(0, BAR + 0.45, 0), _gate)
+	prop("made/barrier", Vector3.ZERO, 90.0, 1.0, _gate)
+	for each in [["props/streetlights", Vector3(-7.0, 0, -5.5), 0.0, 1.0], ["props/streetlights", Vector3(3.5, 0, -5.5), 0.0, 1.0], ["props/vehicle_pickup", Vector3(-3.2, 0, -7.5), 75.0, 0.9],
+			["props/trafficcone_1", Vector3(GATE, 0, 2.1), 0.0, 0.8], ["props/trafficcone_1", Vector3(GATE, 0, -2.1), 0.0, 0.8]]:
+		prop(each[0], each[1], each[2], each[3], set_pieces)
 	var line := glowing(_shape(_box(Vector3(14.0, 0.035, 0.035)), THREAT, Vector3(-6.0, BAR, 1.2), set_pieces))
 	line.sorting_offset = 5.0
 
@@ -42,8 +51,14 @@ func _over(i: int) -> float:
 func _put(x: float, cut: float) -> void:
 	for i in 2:
 		var tall := maxf(BAR + (_over(i) - cut) * EACH, 0.25)
-		_columns[i].scale.y = tall
-		_columns[i].position = Vector3(x - i * 1.9, tall / 2.0, 0)
+		_columns[i].position = Vector3(x - i * 1.9, 0, 0)
+		for light : MeshInstance3D in _columns[i].get_children():
+			if light.has_meta("step"):
+				# the last one is only as high as what is left, so the top is where the level is
+				var high := minf(tall - light.get_meta("step") * STEP, STEP - 0.03)
+				light.visible = high > 0.004
+				light.scale.y = maxf(high, 0.004) / (STEP - 0.03)
+				light.position.y = light.get_meta("step") * STEP + high / 2.0
 		_names[i].position = Vector3(x - i * 1.9, tall + 0.3, 0)
 
 

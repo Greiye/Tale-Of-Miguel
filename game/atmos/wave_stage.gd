@@ -9,7 +9,7 @@ const TALL := 1.3
 const STARTS := -11.0
 const HALTS := -1.9
 
-var _thing : MeshInstance3D
+var _thing : Node3D
 var _rings : Array[MeshInstance3D] = []
 
 
@@ -26,16 +26,14 @@ func build(_p: Dictionary) -> void:
 	_rings.clear()
 	for i in 2:
 		var foot := _speaker(i)
-		var box := _shape(_box(Vector3(0.42, 0.62, 0.36)), METAL, foot + Vector3(0, TALL, 0), set_pieces)
-		box.rotation.y = atan2(-foot.x, -foot.z)
-		_shape(_cylinder(0.14, 0.14, 0.03, 16), Color("aeb9c6"), Vector3(0, -0.06, 0.19), box).rotation.x = PI / 2.0
+		prop("made/speaker", foot + Vector3(0, TALL - 0.31, 0), rad_to_deg(atan2(-foot.x, -foot.z)), 1.0, set_pieces)
 		stick(foot, foot + Vector3(0, TALL - 0.3, 0), 0.04, METAL)
 		_rings.append(ring(WAVE, foot + Vector3(0, 0.08, 0), 0.03))
-	_thing = _shape(_box(Vector3(1.6, 2.2, 1.6)), THREAT, Vector3.ZERO, set_pieces)
+	_thing = prop("props/container_red", Vector3.ZERO, 90.0, 0.62, set_pieces)
 
 
 func _put(z: float) -> void:
-	_thing.position = Vector3(0, 1.1, z)
+	_thing.position = Vector3(0, 0, z - 0.95) # its front is where the plain block had it
 
 
 func hang(progress: float) -> void:

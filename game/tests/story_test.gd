@@ -29,6 +29,7 @@ func _run() -> void:
 	Reviews.file = "user://story_test_reviews.cfg"
 	DirAccess.remove_absolute(FILE)
 	_check_state()
+	_check_people()
 	await _check_words()
 	await _check_box()
 	await _check_play()
@@ -63,6 +64,20 @@ func _check_state() -> void:
 
 
 ## Every way through every scene, by trying the answers and what was done before in many mixtures.
+## Everybody is made of parts that exist, and who sits has the head lower than who stands.
+func _check_people() -> void:
+	for called in Cast.LOOKS:
+		var who := Figure.make(called)
+		add_child(who)
+		var parts := who.find_children("*", "MeshInstance3D", true, false).map(func(one): return String(one.name))
+		_check(parts.size() == Cast.LOOKS[called].parts.size(), "~%s has every part: %s" % [called, parts])
+		var tall := who.head().y
+		who.sit(0.46)
+		_check(who.head().y < tall - 0.1, "~%s sits down: %.2f, %.2f" % [called, tall, who.head().y])
+		who.free()
+	_check(true, "the people: %d" % Cast.LOOKS.size())
+
+
 func _check_words() -> void:
 	var words : DialogueResource = load("res://game/story/chapter_1.dialogue")
 	var seen := {}
@@ -88,7 +103,7 @@ func _check_words() -> void:
 				_check(not line.text.contains("{{") and not line.text.contains("[") and line.text.length() < 200, "~a line as it should be: %s" % line.text)
 				_check(not line.text.contains("—") and not line.text.contains(" - "), "~no dashes: %s" % line.text)
 				if line.character:
-					_check(StoryStage.PEOPLE.has(line.character), "~%s is known" % line.character)
+					_check(Cast.LOOKS.has(line.character), "~%s is known" % line.character)
 					_check((stage.people.has(line.character) and stage.people[line.character].visible) or line.character in PHONE.get(step.scene, []), "~%s is there to say: %s" % [line.character, line.text])
 				var next := line.next_id
 				if line.responses:

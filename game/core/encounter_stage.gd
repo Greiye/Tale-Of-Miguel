@@ -4,11 +4,12 @@ extends Node3D
 ## bits that fly off and come together again, and simple shapes to build the rest from. One unit is a metre.
 
 var hero : Figure
+var grid : MeshInstance3D
 var camera : Camera3D
 var _rng := RandomNumberGenerator.new()
 
 
-## An empty floor, the player's own figure and a camera. Nothing here says when or where the game is set.
+## A floor, the player's own figure and a camera. What stands on it is up to each stage.
 func _build_room() -> void:
 	_rng.seed = 3
 	_build_floor()
@@ -96,8 +97,18 @@ func _build_floor() -> void:
 		for ends in [[Vector3(i, 0, -30), Vector3(i, 0, 30)], [Vector3(-30, 0, i), Vector3(30, 0, i)]]:
 			for end in ends:
 				st.add_vertex(end)
-	var grid := _shape(st.commit(), Color("a3aebb"), Vector3(0, 0.012, 0))
+	grid = _shape(st.commit(), Color("a3aebb"), Vector3(0, 0.012, 0))
 	grid.material_override.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+
+
+## A model from game/art: "props/desk" or "made/bed". It stands on the middle of its base and its front looks at +Z.
+func prop(called: String, spot: Vector3, turn: float = 0.0, size: float = 1.0, parent: Node3D = self) -> Node3D:
+	var made : Node3D = load("res://game/art/%s.glb" % called).instantiate()
+	made.position = spot
+	made.rotation_degrees.y = turn
+	made.scale = Vector3.ONE * size
+	parent.add_child(made)
+	return made
 
 
 func _shape(mesh: Mesh, color: Color, spot: Vector3, parent: Node3D = self) -> MeshInstance3D:

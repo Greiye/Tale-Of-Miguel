@@ -71,7 +71,7 @@ msgid "The late wave"
 msgstr "La onda tardía"
 
 msgid "Work out the delay that lines up two speakers."
-msgstr "Calcula el retardo que alinea dos altavoces."
+msgstr "Calcula el delay que alinea dos bocinas."
 
 msgid "The loudness gate"
 msgstr "La puerta de la sonoridad"
@@ -86,7 +86,7 @@ msgid "look it up"
 msgstr "consultar"
 
 msgid "Directions, delays, loudness and true peak."
-msgstr "Direcciones, retardos, sonoridad y pico real."
+msgstr "Direcciones, delays, sonoridad y pico real."
 
 msgid "Naming a direction by ear"
 msgstr "Reconocer una dirección de oído"
@@ -101,7 +101,7 @@ msgid "height by ear"
 msgstr "altura de oído"
 
 msgid "Time-aligning two speakers"
-msgstr "Alinear dos altavoces en el tiempo"
+msgstr "Alinear dos bocinas en el tiempo"
 
 msgid "time alignment"
 msgstr "alineación en el tiempo"
@@ -143,28 +143,28 @@ msgid "Headphones imitate this with responses measured at somebody's ears. Yours
 msgstr "Los audífonos lo imitan con respuestas medidas en los oídos de alguien. Los tuyos son distintos, así que es común confundir adelante y atrás. Estos sonidos usan un solo par de oídos medido, no el renderizador de Dolby."
 
 msgid "Lining up speakers"
-msgstr "Alinear altavoces"
+msgstr "Alinear bocinas"
 
 msgid "Every speaker should reach the listening position at the same moment. When one stands nearer, it gets a delay."
-msgstr "El sonido de todos los altavoces debe llegar a la posición de escucha en el mismo momento. Cuando uno está más cerca, se le pone un retardo."
+msgstr "El sonido de todas las bocinas debe llegar a la posición de escucha al mismo tiempo. Cuando una está más cerca, se le pone un delay (retardo)."
 
 msgid "The sum"
 msgstr "La cuenta"
 
 msgid "Delay in ms = difference in metres ÷ 343 × 1000. Sound needs about 2.9 ms for each metre. At 48 kHz, one millisecond is 48 samples."
-msgstr "Retardo en ms = diferencia en metros ÷ 343 × 1000. El sonido tarda unos 2.9 ms por cada metro. A 48 kHz, un milisegundo son 48 muestras."
+msgstr "Delay en ms = diferencia en metros ÷ 343 × 1000. El sonido tarda unos 2.9 ms por cada metro. A 48 kHz, un milisegundo son 48 muestras."
 
 msgid "The usual mistake"
 msgstr "El error de siempre"
 
 msgid "Using a speaker's whole distance. Only the difference counts, because the rest of the way is the same for both."
-msgstr "Usar toda la distancia de un altavoz. Solo cuenta la diferencia, porque el resto del camino es igual para los dos."
+msgstr "Usar toda la distancia de una bocina. Solo cuenta la diferencia, porque el resto del camino es igual para las dos."
 
 msgid "In a real room"
 msgstr "En una sala de verdad"
 
 msgid "The speakers are matched in level too, with pink noise and a meter at the listening position."
-msgstr "Los altavoces también se igualan en nivel, con ruido rosa y un medidor en la posición de escucha."
+msgstr "Las bocinas también se igualan en nivel, con ruido rosa y un medidor en la posición de escucha."
 
 msgid "Loudness and true peak"
 msgstr "Sonoridad y pico real"
@@ -227,10 +227,10 @@ msgid "Put on headphones, the right way round. Try the sounds below first, for a
 msgstr "Ponte los audífonos, cada lado en su oído. Antes de empezar, prueba los sonidos de abajo todo el tiempo que quieras."
 
 msgid "Two speakers stand at different distances. Their waves only stop what is coming when they arrive at the same moment."
-msgstr "Dos altavoces están a distancias distintas. Sus ondas solo detienen lo que viene si llegan en el mismo momento."
+msgstr "Dos bocinas están a distancias distintas. Sus ondas solo detienen lo que viene si llegan al mismo tiempo."
 
 msgid "Work out how long the nearer one has to wait. Have paper or a calculator ready."
-msgstr "Calcula cuánto tiene que esperar el más cercano. Ten a la mano papel o una calculadora."
+msgstr "Calcula cuánto tiene que esperar la más cercana. Ten a la mano papel o una calculadora."
 
 msgid "Every master has to fit under two bars: one for its loudness and one for its true peak. Too high, and it brings the gate down."
 msgstr "Todo máster tiene que caber debajo de dos barras: una para su sonoridad y otra para su pico real. Si es demasiado alto, hace caer la puerta."
@@ -416,16 +416,16 @@ msgid "It got here before there was an answer."
 msgstr "Llegó antes de que hubiera respuesta."
 
 msgid "Both speakers fire at the same moment, but the left one stands nearer. Two waves that arrive together stop what is coming. One after the other, they don't. Delay the nearer speaker so that both arrive as one."
-msgstr "Los dos altavoces disparan en el mismo momento, pero el izquierdo está más cerca. Dos ondas que llegan juntas detienen lo que viene. Una tras otra, no. Retarda el altavoz más cercano para que las dos lleguen como una sola."
+msgstr "Las dos bocinas disparan al mismo tiempo, pero la izquierda está más cerca. Dos ondas que llegan juntas detienen lo que viene. Una tras otra, no. Retrasa la bocina más cercana para que las dos lleguen como una sola."
 
 msgid "Both speakers fire at the same moment, but the right one stands nearer. Two waves that arrive together stop what is coming. One after the other, they don't. Delay the nearer speaker so that both arrive as one."
-msgstr "Los dos altavoces disparan en el mismo momento, pero el derecho está más cerca. Dos ondas que llegan juntas detienen lo que viene. Una tras otra, no. Retarda el altavoz más cercano para que las dos lleguen como una sola."
+msgstr "Las dos bocinas disparan al mismo tiempo, pero la derecha está más cerca. Dos ondas que llegan juntas detienen lo que viene. Una tras otra, no. Retrasa la bocina más cercana para que las dos lleguen como una sola."
 
 msgid "Left speaker"
-msgstr "Altavoz izquierdo"
+msgstr "Bocina izquierda"
 
 msgid "Right speaker"
-msgstr "Altavoz derecho"
+msgstr "Bocina derecha"
 
 msgid "Speed of sound"
 msgstr "Velocidad del sonido"
@@ -434,22 +434,22 @@ msgid "Sample rate"
 msgstr "Frecuencia de muestreo"
 
 msgid "Delay for the left speaker"
-msgstr "Retardo del altavoz izquierdo"
+msgstr "Delay de la bocina izquierda"
 
 msgid "Delay for the right speaker"
-msgstr "Retardo del altavoz derecho"
+msgstr "Delay de la bocina derecha"
 
 msgid "samples"
 msgstr "muestras"
 
 msgid "The delay goes from 0 to 2400 samples."
-msgstr "El retardo va de 0 a 2400 muestras."
+msgstr "El delay va de 0 a 2400 muestras."
 
 msgid "The delay goes from 0 to 50 ms."
-msgstr "El retardo va de 0 a 50 ms."
+msgstr "El delay va de 0 a 50 ms."
 
 msgid "Only the difference in distance matters. The rest of the way is the same for both."
-msgstr "Solo importa la diferencia de distancia. El resto del camino es igual para los dos."
+msgstr "Solo importa la diferencia de distancia. El resto del camino es igual para las dos."
 
 msgid "Time is distance divided by speed. Times 1000 makes milliseconds of seconds. That's about 2.9 ms for each metre."
 msgstr "El tiempo es la distancia entre la velocidad. Por 1000, los segundos se vuelven milisegundos. Son unos 2.9 ms por cada metro."
@@ -470,7 +470,7 @@ msgid "One after the other"
 msgstr "Una tras otra"
 
 msgid "That was one speaker's whole travel time."
-msgstr "Ese era el tiempo de todo el camino de un altavoz."
+msgstr "Ese era el tiempo de todo el camino de una bocina."
 
 msgid "Only the difference counts."
 msgstr "Solo cuenta la diferencia."
@@ -593,7 +593,7 @@ msgid "Off. It drifts, and waits just short of you."
 msgstr "Apagado. Se acerca despacio y te espera a un paso de ti."
 
 msgid "You have played chapter 1 to the end."
-msgstr "Jugaste el capítulo 1 hasta el final."
+msgstr "Terminaste el capítulo 1."
 
 msgid "Play it again"
 msgstr "Jugarlo otra vez"
@@ -608,7 +608,7 @@ msgid "End of chapter 1"
 msgstr "Fin del capítulo 1"
 
 msgid "Tap, click or space"
-msgstr "Toca, haz clic o pulsa espacio"
+msgstr "Toca, da clic o pulsa espacio"
 
 msgid "Skip scene"
 msgstr "Saltar escena"
@@ -644,13 +644,13 @@ msgid "tomorrow"
 msgstr "mañana"
 
 msgid "Click to go on"
-msgstr "Haz clic para seguir"
+msgstr "Da clic para seguir"
 
 msgid "Ready?"
 msgstr "¿Seguimos?"
 
 msgid "Click to go on. Esc frees the mouse again."
-msgstr "Haz clic para seguir. Esc vuelve a soltar el ratón."
+msgstr "Da clic para seguir. Esc vuelve a soltar el mouse."
 
 msgid "Getting ready"
 msgstr "Preparando"
@@ -665,7 +665,7 @@ msgid "This browser won't let the game keep anything. You can play, but your pro
 msgstr "Este navegador no deja que el juego guarde nada. Puedes jugar, pero tu avance se perderá al cerrar o recargar la página. Casi siempre ayuda usar una ventana normal en vez de una privada."
 
 msgid "Click to start"
-msgstr "Haz clic para empezar"
+msgstr "Da clic para empezar"
 
 msgid "TAB_GAMEPLAY"
 msgstr "Juego"
@@ -686,7 +686,7 @@ msgid "LAB_HEADBOB"
 msgstr "Balanceo de la cámara"
 
 msgid "LAB_MOUSE_SENS"
-msgstr "Sensibilidad del ratón"
+msgstr "Sensibilidad del mouse"
 
 msgid "BTN_INVERT_Y"
 msgstr "Invertir eje Y"
@@ -698,7 +698,7 @@ msgid "BTN_TOGGLE_CROUCH"
 msgstr "Agacharse con un toque"
 
 msgid "LAB_GAMEPAD_SETTINGS"
-msgstr "Ajustes del mando"
+msgstr "Ajustes del control"
 
 msgid "LAB_LOOK_SENSITIVITY"
 msgstr "Sensibilidad al mirar"

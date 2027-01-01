@@ -1,6 +1,6 @@
 class_name StageSun
 extends DirectionalLight3D
-## The one light with shadows that every scene of plain shapes has.
+## The one light with shadows that every scene has.
 
 
 func _init() -> void:
